@@ -29,7 +29,7 @@ fi
 
 CORE_TIPS=(
 	# ── Framework ─────────────────────────────────────────────
-	"Keep CorexTerm updated: ${D_CYAN}corex update corex${NC}"
+	"Keep CorexTerm updated: ${D_CYAN}corex update core${NC}"
 	"Check your version: ${D_CYAN}corex --version${NC}"
 	"Enable debug logs: ${D_CYAN}export CORE_DEBUG=1${NC}"
 	"Shell remembers your last directory — open Termux where you left off"
