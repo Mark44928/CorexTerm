@@ -34,7 +34,6 @@ install_ai() {
   list_item "OpenCode ${GRAY}(${D_GREEN}opencode${GRAY})"
   list_item "ChatChain ${GRAY}(${D_GREEN}chatchain${GRAY})"
   list_item "Continue CLI ${GRAY}(${D_GREEN}continue${GRAY})"
-  list_item "Aider ${GRAY}(${D_GREEN}aider${GRAY})"
   list_item "Crush ${GRAY}(${D_GREEN}crush${GRAY})"
   list_item "Muse Code ${GRAY}(${D_GREEN}muse-code${GRAY})"
   list_item "Qoder ${GRAY}(${D_GREEN}qoder${GRAY})"

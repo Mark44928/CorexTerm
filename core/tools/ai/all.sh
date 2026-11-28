@@ -16,7 +16,6 @@ AI_TOOLS=(
   "opencode"
   "chatchain"
   "continue"
-  "aider"
   "crush"
   "muse-code"
   "qoder"
@@ -61,7 +60,6 @@ source "$(dirname "$BASH_SOURCE")/codex/install.sh"
 source "$(dirname "$BASH_SOURCE")/opencode/install.sh"
 source "$(dirname "$BASH_SOURCE")/chatchain/install.sh"
 source "$(dirname "$BASH_SOURCE")/continue/install.sh"
-source "$(dirname "$BASH_SOURCE")/aider/install.sh"
 source "$(dirname "$BASH_SOURCE")/crush/install.sh"
 source "$(dirname "$BASH_SOURCE")/muse-code/install.sh"
 source "$(dirname "$BASH_SOURCE")/qoder/install.sh"
@@ -142,10 +140,6 @@ install_all_ai_tools() {
       ;;
     continue)
       loading "Installing Continue CLI" install_continue
-      case $? in 0) ((installed_count++));; 1) ((failed_count++));; esac
-      ;;
-    aider)
-      loading "Installing Aider" install_aider
       case $? in 0) ((installed_count++));; 1) ((failed_count++));; esac
       ;;
     crush)
@@ -326,10 +320,6 @@ uninstall_all_ai_tools() {
       ;;
     continue)
       uninstall_continue
-      case $? in 0) ((uninstalled_count++));; 1) ((failed_count++));; esac
-      ;;
-    aider)
-      uninstall_aider
       case $? in 0) ((uninstalled_count++));; 1) ((failed_count++));; esac
       ;;
     crush)
