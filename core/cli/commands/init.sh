@@ -9,7 +9,7 @@ init_help() {
 	echo
 	box "Core Project Initializer"
 	echo
-	log_info "Usage: core init <template>"
+	log_info "Usage: corex init <template>"
 	echo
 	log_info "Run this inside an existing project to configure it."
 	echo
@@ -22,10 +22,10 @@ init_help() {
 	echo
 	separator_section "Examples"
 	echo
-	printf "    ${D_CYAN}cd my-next-app && core init next${NC}\n"
-	printf "    ${D_CYAN}cd my-react-app && core init react${NC}\n"
-	printf "    ${D_CYAN}cd api && core init express${NC}\n"
-	printf "    ${D_CYAN}cd backend && core init nest${NC}\n"
+	printf "    ${D_CYAN}cd my-next-app && corex init next${NC}\n"
+	printf "    ${D_CYAN}cd my-react-app && corex init react${NC}\n"
+	printf "    ${D_CYAN}cd api && corex init express${NC}\n"
+	printf "    ${D_CYAN}cd backend && corex init nest${NC}\n"
 	echo
 }
 
