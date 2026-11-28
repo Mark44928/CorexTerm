@@ -392,7 +392,7 @@ _install_specific_tools() {
         case $? in 0) ((installed_count++));; 1) ((failed_count++));; esac
         ;;
       tmate)
-        install_tmate
+        loading "Installing Tmate" pkg install tmate &>>"$LOG_FILE"
         case $? in 0) ((installed_count++));; 1) ((failed_count++));; esac
         ;;
       tmux)
