@@ -54,7 +54,7 @@ core_help() {
   echo
   separator_section "Quick Start"
   echo
-  list_item "Run: ${D_CYAN}core${D_NC} to see available commands"
+  list_item "Run: ${D_CYAN}corex${D_NC} to see available commands"
   list_item "Run: ${D_CYAN}corex open${D_NC} for official documentation"
   list_item "Run: ${D_CYAN}corex install <module>${D_NC} to install modules"
   echo
