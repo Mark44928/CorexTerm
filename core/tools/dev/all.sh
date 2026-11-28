@@ -59,7 +59,6 @@ TOOLS_PACKAGES=(
 	"traceroute"
 	"whois"
 	"socat"
-	"gping"
 	"superfile"
 	"choose"
 	"bmon"

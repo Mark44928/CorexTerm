@@ -443,6 +443,10 @@ _install_specific_tools() {
         install_udocker
         case $? in 0) ((installed_count++));; 1) ((failed_count++));; esac
         ;;
+      gping)
+        loading "Installing Gping" pkg install gping &>>"$LOG_FILE"
+        case $? in 0) ((installed_count++));; 1) ((failed_count++));; esac
+        ;;
       superfile)
         install_superfile
         case $? in 0) ((installed_count++));; 1) ((failed_count++));; esac
