@@ -30,7 +30,7 @@ TOOLS_PACKAGES=(
 	"ripgrep"
 	"fd"
 	"htop"
-	"ncdu"
+	"gdu"
 	"zoxide"
 	"starship"
 	"sd"
