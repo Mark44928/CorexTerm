@@ -7,6 +7,8 @@
 >
 > Upstream: [DevCoreXOfficial/core-termux](https://github.com/DevCoreXOfficial/core-termux)
 
+<img src="docs/screenshot.png" width="760" alt="CorexTerm screenshot">
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/DevCoreXOfficial/core-termux/main/assets/images/logo.svg" alt="CorexTerm Logo" width="600">
 </p>
