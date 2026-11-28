@@ -579,7 +579,7 @@ All [Common Modules](#common-modules) are valid targets, plus:
 | Target | Description |
 |--------|-------------|
 | `corex` | CorexTerm documentation |
-| `devcorex` | DevCoreX official website |
+| `site` | CorexTerm website |
 
 ---
 

@@ -91,7 +91,7 @@ _hugging_face_setup_path() {
     echo "" >>"$rc_file"
   fi
 
-  echo "# Added by core-termux hugging-face installer" >>"$rc_file"
+  echo "# Added by CorexTerm hugging-face installer" >>"$rc_file"
   echo "$path_line" >>"$rc_file"
   log_success "Added ~/.local/bin to PATH in $(basename "$rc_file")"
   list_item "Run: ${D_CYAN}source $(basename "$rc_file")${D_NC} to apply, or restart your terminal"

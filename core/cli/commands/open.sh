@@ -3,7 +3,7 @@
 import "@/utils/log"
 import "@/utils/colors"
 
-OPEN_BASE_URL="https://devcorex-web.vercel.app"
+OPEN_BASE_URL="https://mark44928.github.io/CorexTerm"
 
 open_main() {
 	if [[ $# -eq 0 ]]; then
@@ -15,14 +15,14 @@ open_main() {
 	local url=""
 
 	case "$target" in
-	devcorex)
+	site)
 		url="$OPEN_BASE_URL"
 		;;
 	core | help)
-		url="$OPEN_BASE_URL/core-termux"
+		url="$OPEN_BASE_URL"
 		;;
 	lang | db | ai | editor | dev | npm | shell | ui | auto)
-		url="$OPEN_BASE_URL/core-termux/$target"
+		url="$OPEN_BASE_URL/#$target"
 		;;
 	--help | -h)
 		open_help
@@ -56,7 +56,7 @@ open_help() {
 	separator_section "Targets"
 	echo
 	printf "    ${D_GREEN}%-14s${D_NC} ${D_DIM}%s${D_NC}\n" "corex" "CorexTerm documentation"
-	printf "    ${D_GREEN}%-14s${D_NC} ${D_DIM}%s${D_NC}\n" "devcorex" "DevCoreX website"
+	printf "    ${D_GREEN}%-14s${D_NC} ${D_DIM}%s${D_NC}\n" "site" "CorexTerm website"
 	printf "    ${D_GREEN}%-14s${D_NC} ${D_DIM}%s${D_NC}\n" "lang" "Language modules"
 	printf "    ${D_GREEN}%-14s${D_NC} ${D_DIM}%s${D_NC}\n" "db" "Database modules"
 	printf "    ${D_GREEN}%-14s${D_NC} ${D_DIM}%s${D_NC}\n" "ai" "AI tools"

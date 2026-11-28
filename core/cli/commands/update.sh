@@ -755,7 +755,7 @@ update_core() {
   else
     log_warn "Not a git repository, cannot update"
     log_info "If you installed via curl, reinstall with:"
-    echo "  curl -fsSL https://raw.githubusercontent.com/DevCoreXOfficial/core-termux/main/install.sh | bash"
+    echo "  curl -fsSL https://raw.githubusercontent.com/Mark44928/CorexTerm/main/install.sh | bash"
   fi
 
   echo

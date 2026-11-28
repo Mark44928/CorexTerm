@@ -1,5 +1,5 @@
 #!/data/data/com.termux/files/usr/glibc/bin/python
-"""Cactus Engine CLI launcher for core-termux.
+"""Cactus Engine CLI launcher for CorexTerm.
 
 Runs the normal cactus CLI after applying a small compatibility patch:
 

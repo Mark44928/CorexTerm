@@ -359,7 +359,7 @@ _check_file() {
   fi
 }
 
-# Check if extra-keys are configured by core-termux
+# Check if extra-keys are configured by CorexTerm
 _check_extra_keys() {
   if grep -qF "terminal-cursor-blink-rate=500" "$HOME/.termux/termux.properties" 2>/dev/null; then
     echo -e "${D_GREEN}installed${NC}"

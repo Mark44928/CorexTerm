@@ -15,7 +15,7 @@
 //     only needs a local ollama server (default http://127.0.0.1:11434).
 //
 // Invocation formats below were verified against each agent's real --help
-// output on Termux (core-termux integration). Differences from upstream:
+// output on Termux (CorexTerm integration). Differences from upstream:
 //   kilo/kilo-code:  `kilo run '{prompt}'`        (NOT -p)
 //   mimo/mimo-code:  `mimo run '{prompt}'`        (NOT -p)
 //   mmx/minimax:     `mmx text chat --message`    (generation CLI, NOT -p)
