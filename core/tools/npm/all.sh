@@ -186,6 +186,9 @@ update_all_npm_packages() {
     turbopack)
       update_turbopack
       ;;
+    *)
+      loading "Updating $tool (npm)" npm update -g "$tool" &>>"$LOG_FILE"
+      ;;
     esac
   done
   echo

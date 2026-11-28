@@ -338,6 +338,9 @@ update_all_dev() {
     superfile)
       update_superfile
       ;;
+    *)
+      loading "Updating $tool" pkg upgrade "$tool" &>>"$LOG_FILE"
+      ;;
     esac
   done
   echo

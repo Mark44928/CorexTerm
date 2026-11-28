@@ -14,6 +14,7 @@ AI_TOOLS=(
   "ollama"
   "codex"
   "opencode"
+  "chatchain"
   "muse-code"
   "qoder"
   "kilocode-cli"
@@ -55,6 +56,7 @@ source "$(dirname "$BASH_SOURCE")/openclaw/install.sh"
 source "$(dirname "$BASH_SOURCE")/ollama/install.sh"
 source "$(dirname "$BASH_SOURCE")/codex/install.sh"
 source "$(dirname "$BASH_SOURCE")/opencode/install.sh"
+source "$(dirname "$BASH_SOURCE")/chatchain/install.sh"
 source "$(dirname "$BASH_SOURCE")/muse-code/install.sh"
 source "$(dirname "$BASH_SOURCE")/qoder/install.sh"
 source "$(dirname "$BASH_SOURCE")/kilocode-cli/install.sh"
@@ -126,6 +128,10 @@ install_all_ai_tools() {
       ;;
     opencode)
       loading "Installing OpenCode" install_opencode
+      case $? in 0) ((installed_count++));; 1) ((failed_count++));; esac
+      ;;
+    chatchain)
+      loading "Installing ChatChain" install_chatchain
       case $? in 0) ((installed_count++));; 1) ((failed_count++));; esac
       ;;
     muse-code)
@@ -294,6 +300,10 @@ uninstall_all_ai_tools() {
       ;;
     opencode)
       uninstall_opencode
+      case $? in 0) ((uninstalled_count++));; 1) ((failed_count++));; esac
+      ;;
+    chatchain)
+      uninstall_chatchain
       case $? in 0) ((uninstalled_count++));; 1) ((failed_count++));; esac
       ;;
     muse-code)

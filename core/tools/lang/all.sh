@@ -148,6 +148,9 @@ update_all_lang_packages() {
 		bun)
 			update_bun
 			;;
+		*)
+			loading "Updating $tool" pkg upgrade "$tool" &>>"$LOG_FILE"
+			;;
 		esac
 	done
 	echo

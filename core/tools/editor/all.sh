@@ -69,6 +69,9 @@ update_all_editor_components() {
     nvchad)
       update_nvchad
       ;;
+    *)
+      loading "Updating $tool" pkg upgrade "$tool" &>>"$LOG_FILE"
+      ;;
     esac
   done
   echo

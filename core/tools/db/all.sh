@@ -109,6 +109,9 @@ update_all_db_tools() {
     redis)
       update_redis
       ;;
+    *)
+      loading "Updating $tool" pkg upgrade "$tool" &>>"$LOG_FILE"
+      ;;
     esac
   done
   echo
