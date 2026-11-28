@@ -14,7 +14,7 @@ LANGUAGE_PACKAGES=(
 	"golang"
   "bun"
   "ruby"
-  "lua"
+  "luajit"
   "nim"
   "zig"
   "dart"
