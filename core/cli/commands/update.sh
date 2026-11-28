@@ -68,7 +68,7 @@ _update_full_module() {
   local target="$1"
 
   case "$target" in
-  core)
+  core|corex)
     update_core
     ;;
   lang)
