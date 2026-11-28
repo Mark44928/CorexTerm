@@ -13,6 +13,11 @@ LANGUAGE_PACKAGES=(
 	"clang"
 	"golang"
   "bun"
+  "ruby"
+  "lua"
+  "nim"
+  "zig"
+  "dart"
 )
 
 source "$(dirname "$BASH_SOURCE")/nodejs/install.sh"

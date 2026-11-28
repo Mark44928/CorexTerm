@@ -16,6 +16,10 @@ NODE_PACKAGES=(
 	"ncu"
 	"ngrok"
 	"turbopack"
+	"ts-node"
+	"nodemon"
+	"pm2"
+	"http-server"
 )
 
 source "$(dirname "$BASH_SOURCE")/typescript/install.sh"
