@@ -21,6 +21,9 @@ D_PURPLE=$'\e[0;35m'
 D_YELLOW=$'\e[0;33m'
 D_NC=$'\e[0;37m' # no color or white
 
+# CorexTerm signature teal (truecolor)
+TEAL=$'\e[38;2;45;212;191m'
+
 # background colors
 BG_BLACK=$(setterm -background black)
 BG_BLUE=$(setterm -background blue)

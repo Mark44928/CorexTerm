@@ -98,9 +98,9 @@ box() {
 	local len=${#text}
 	local line=$(printf "%$((len + 2))s")
 
-	echo -e "${GRAY}╭${line// /─}╮${NC}"
-	echo -e "${GRAY}│${D_CYAN} $text ${GRAY}│${NC}"
-	echo -e "${GRAY}╰${line// /─}╯${NC}"
+	echo -e "${TEAL}╭${line// /─}╮${NC}"
+	echo -e "${TEAL}│${NC} $text ${TEAL}│${NC}"
+	echo -e "${TEAL}╰${line// /─}╯${NC}"
 }
 
 box_large() {

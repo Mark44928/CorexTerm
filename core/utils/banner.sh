@@ -21,9 +21,8 @@ fi
 
 if [[ -n "$BANNER_VERSION" ]]; then
 	printf "\n"
-	printf " ${GRAY}DevCoreX ${NC}Software Development Community${NC}\n"
-	printf "     ${NC}Welcome to${GRAY} CorexTerm ${DGREEN}v%s${NC}\n" "$BANNER_VERSION"
-	printf "        ${NC}Run ${DGREEN}core${NC} to get started${NC}\n"
+	printf " ${GRAY}◆ CODEXTERM ${NC}v${DGREEN}%s${NC}  ${GRAY}— the dependency-free dev environment${NC}\n" "$BANNER_VERSION"
+	printf "     ${NC}Run ${DGREEN}corex${NC} to get started${NC}\n"
 fi
 
 # ── Random Tip ──────────────────────────────────────────────
