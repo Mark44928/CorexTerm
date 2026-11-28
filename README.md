@@ -1,5 +1,12 @@
 # Core-Termux — Modular Dev Environment
 
+> **CorexTerm fork additions (Mark44928):**
+> - `core fleet` — catalogue of the 19-repo Mark44928 family (games, calculators, tools, themes)
+> - `core install mark` — clone the whole fleet into `~/Mark44928`
+> - `core install ai --muse-code` — Meta's Muse Code CLI, proot-patched for Android (SIGSYS fix)
+>
+> Upstream: [DevCoreXOfficial/core-termux](https://github.com/DevCoreXOfficial/core-termux)
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/DevCoreXOfficial/core-termux/main/assets/images/logo.svg" alt="Core-Termux Logo" width="600">
 </p>
