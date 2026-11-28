@@ -67,6 +67,10 @@ install_all_lang_packages() {
 			loading "Installing Bun" install_bun
 			case $? in 0) ((installed_count++));; 1) ((failed_count++));; esac
 			;;
+		*)
+			loading "Installing $tool" pkg install "$tool" &>>"$LOG_FILE"
+			case $? in 0) ((installed_count++));; 1) ((failed_count++));; esac
+			;;
 		esac
 	done
 

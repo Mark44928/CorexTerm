@@ -168,6 +168,10 @@ install_all_dev() {
 			loading "Installing SuperFile" install_superfile
 			case $? in 0) ((installed_count++));; 1) ((failed_count++));; esac
 			;;
+		*)
+			loading "Installing $tool" pkg install "$tool" &>>"$LOG_FILE"
+			case $? in 0) ((installed_count++));; 1) ((failed_count++));; esac
+			;;
 		esac
 	done
 

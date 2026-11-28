@@ -84,6 +84,10 @@ install_all_npm_packages() {
 			loading "Installing Turbopack toolchain" install_turbopack
 			case $? in 0) ((installed_count++));; 1) ((failed_count++));; esac
 			;;
+		*)
+			loading "Installing $tool (npm)" npm install -g "$tool" &>>"$LOG_FILE"
+			case $? in 0) ((installed_count++));; 1) ((failed_count++));; esac
+			;;
 		esac
 	done
 
