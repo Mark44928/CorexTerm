@@ -9,8 +9,10 @@
 
 <img src="docs/screenshot.png" width="760" alt="CorexTerm screenshot">
 
+<img src="docs/screenshot-cli.png" width="640" alt="CorexTerm CLI screenshot">
+
 <p align="center">
-  <img src="https://raw.githubusercontent.com/DevCoreXOfficial/core-termux/main/assets/images/logo.svg" alt="CorexTerm Logo" width="600">
+  <img src="assets/images/logo.svg" alt="CorexTerm Logo" width="600">
 </p>
 
 <p align="center">
@@ -18,10 +20,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/DevCoreXOfficial/core-termux">
+  <a href="https://github.com/Mark44928/CorexTerm">
     <img src="https://img.shields.io/badge/version-4.27.2-0078D4?style=for-the-badge&logo=appveyor" alt="Version">
   </a>
-  <a href="https://github.com/DevCoreXOfficial/core-termux/blob/main/LICENSE">
+  <a href="https://github.com/Mark44928/CorexTerm/blob/main/LICENSE">
     <img src="https://img.shields.io/badge/license-MIT-0078D4?style=for-the-badge&logo=bookstack" alt="License">
   </a>
   <a href="https://termux.dev/">
@@ -30,22 +32,22 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/DevCoreXOfficial/core-termux/stargazers">
-    <img src="https://img.shields.io/github/stars/DevCoreXOfficial/core-termux?style=for-the-badge&logo=github&color=f5c542" alt="Stars">
+  <a href="https://github.com/Mark44928/CorexTerm/stargazers">
+    <img src="https://img.shields.io/github/stars/Mark44928/CorexTerm?style=for-the-badge&logo=github&color=f5c542" alt="Stars">
   </a>
-  <a href="https://github.com/DevCoreXOfficial/core-termux/network/members">
-    <img src="https://img.shields.io/github/forks/DevCoreXOfficial/core-termux?style=for-the-badge&logo=github&color=94a3b8" alt="Forks">
+  <a href="https://github.com/Mark44928/CorexTerm/network/members">
+    <img src="https://img.shields.io/github/forks/Mark44928/CorexTerm?style=for-the-badge&logo=github&color=94a3b8" alt="Forks">
   </a>
-  <a href="https://github.com/DevCoreXOfficial/core-termux/issues">
-    <img src="https://img.shields.io/github/issues/DevCoreXOfficial/core-termux?style=for-the-badge&logo=github&color=ef4444" alt="Issues">
+  <a href="https://github.com/Mark44928/CorexTerm/issues">
+    <img src="https://img.shields.io/github/issues/Mark44928/CorexTerm?style=for-the-badge&logo=github&color=ef4444" alt="Issues">
   </a>
-  <a href="https://github.com/DevCoreXOfficial/core-termux/pulls">
-    <img src="https://img.shields.io/github/issues-pr/DevCoreXOfficial/core-termux?style=for-the-badge&logo=github&color=22c55e" alt="Pull Requests">
+  <a href="https://github.com/Mark44928/CorexTerm/pulls">
+    <img src="https://img.shields.io/github/issues-pr/Mark44928/CorexTerm?style=for-the-badge&logo=github&color=22c55e" alt="Pull Requests">
   </a>
 </p>
 
 <p align="center">
-  <a href="https://devcorex-web.vercel.app/core-termux">
+  <a href="https://mark44928.github.io/CorexTerm/">
     <img src="https://img.shields.io/badge/%F0%9F%9A%80_Get%20Started-0078D4?style=for-the-badge" alt="Get Started">
   </a>
 </p>
@@ -62,13 +64,13 @@
 ## Quick Installation
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/DevCoreXOfficial/core-termux/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/Mark44928/CorexTerm/main/install.sh | bash
 ```
 
 Then run:
 
 ```bash
-core
+corex
 ```
 
 ---
@@ -1153,13 +1155,13 @@ The framework checks for updates automatically:
 - **Notification:** Shown when running `corex` if new version exists
 
 ```bash
-$ core
+$ corex
 
 ── Update Available ─────────────────────────────────
 
 ⚠ New version available: 4.27.1 (current: 4.27.0)
 
-➜ Run: corex update corex to update
+➜ Run: corex update to update
 ```
 
 To update:
