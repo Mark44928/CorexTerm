@@ -10,6 +10,11 @@ DB_TOOLS=(
 	"sqlite"
 	"mongodb"
 	"redis"
+	"pgcli"
+	"mycli"
+	"litecli"
+	"iredis"
+	"mongosh"
 )
 
 source "$(dirname "$BASH_SOURCE")/postgresql/install.sh"
@@ -42,6 +47,10 @@ install_all_db_tools() {
 			;;
 		redis)
 			loading "Installing Redis" install_redis
+			case $? in 0) ((installed_count++));; 1) ((failed_count++));; esac
+			;;
+		*)
+			loading "Installing $tool" pkg install "$tool" &>>"$LOG_FILE"
 			case $? in 0) ((installed_count++));; 1) ((failed_count++));; esac
 			;;
 		esac

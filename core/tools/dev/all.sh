@@ -47,6 +47,12 @@ TOOLS_PACKAGES=(
 	"xh"
 	"gping"
 	"tealdeer"
+	"httpie"
+	"hurl"
+	"oha"
+	"jujutsu"
+	"git-cliff"
+	"cargo-audit"
 )
 
 source "$(dirname "$BASH_SOURCE")/gh/install.sh"

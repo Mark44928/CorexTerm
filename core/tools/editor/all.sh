@@ -7,6 +7,10 @@ LOG_FILE="$CORE_CACHE/install_editor.log"
 EDITOR_COMPONENTS=(
 	"neovim"
 	"nvchad"
+	"helix"
+	"micro"
+	"vim"
+	"nano"
 )
 
 source "$(dirname "$BASH_SOURCE")/neovim/install.sh"
@@ -24,6 +28,10 @@ install_all_editor_components() {
 			;;
 		nvchad)
 			loading "Installing NvChad" install_nvchad
+			case $? in 0) ((installed_count++));; 1) ((failed_count++));; esac
+			;;
+		*)
+			loading "Installing $tool" pkg install "$tool" &>>"$LOG_FILE"
 			case $? in 0) ((installed_count++));; 1) ((failed_count++));; esac
 			;;
 		esac
