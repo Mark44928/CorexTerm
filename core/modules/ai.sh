@@ -32,6 +32,7 @@ install_ai() {
   list_item "Ollama ${GRAY}(${D_GREEN}ollama${GRAY})"
   list_item "Codex ${GRAY}(${D_GREEN}codex${GRAY})"
   list_item "OpenCode ${GRAY}(${D_GREEN}opencode${GRAY})"
+  list_item "Muse Code ${GRAY}(${D_GREEN}muse-code${GRAY})"
   list_item "Qoder ${GRAY}(${D_GREEN}qoder${GRAY})"
   list_item "Kilo Code CLI ${GRAY}(${D_GREEN}kilo${GRAY})"
   list_item "Cactus Needle ${GRAY}(${D_GREEN}needle${GRAY})"

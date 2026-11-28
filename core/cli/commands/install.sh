@@ -167,6 +167,10 @@ _install_specific_tools() {
         install_opencode
         case $? in 0) ((installed_count++));; 1) ((failed_count++));; esac
         ;;
+      muse-code)
+        install_muse_code
+        case $? in 0) ((installed_count++));; 1) ((failed_count++));; esac
+        ;;
       qoder)
         install_qoder
         case $? in 0) ((installed_count++));; 1) ((failed_count++));; esac

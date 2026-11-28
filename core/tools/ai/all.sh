@@ -14,6 +14,7 @@ AI_TOOLS=(
   "ollama"
   "codex"
   "opencode"
+  "muse-code"
   "qoder"
   "kilocode-cli"
   "cactus-needle"
@@ -54,6 +55,7 @@ source "$(dirname "$BASH_SOURCE")/openclaw/install.sh"
 source "$(dirname "$BASH_SOURCE")/ollama/install.sh"
 source "$(dirname "$BASH_SOURCE")/codex/install.sh"
 source "$(dirname "$BASH_SOURCE")/opencode/install.sh"
+source "$(dirname "$BASH_SOURCE")/muse-code/install.sh"
 source "$(dirname "$BASH_SOURCE")/qoder/install.sh"
 source "$(dirname "$BASH_SOURCE")/kilocode-cli/install.sh"
 source "$(dirname "$BASH_SOURCE")/cactus-needle/install.sh"
@@ -124,6 +126,10 @@ install_all_ai_tools() {
       ;;
     opencode)
       loading "Installing OpenCode" install_opencode
+      case $? in 0) ((installed_count++));; 1) ((failed_count++));; esac
+      ;;
+    muse-code)
+      loading "Installing Muse Code" install_muse_code
       case $? in 0) ((installed_count++));; 1) ((failed_count++));; esac
       ;;
     qoder)
