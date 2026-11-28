@@ -52,6 +52,7 @@ TOOLS_PACKAGES=(
 	"jujutsu"
 	"git-cliff"
 	"cargo-audit"
+	"shellcheck"
 )
 
 source "$(dirname "$BASH_SOURCE")/gh/install.sh"
