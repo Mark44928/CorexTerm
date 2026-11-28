@@ -569,6 +569,9 @@ update_all_ai_tools() {
     walkie)
       update_walkie
       ;;
+    crush)
+      update_crush
+      ;;
     esac
   done
   echo
@@ -730,6 +733,10 @@ reinstall_all_ai_tools() {
       ;;
     walkie)
       reinstall_walkie
+      case $? in 0) ((reinstalled_count++));; 1) ((failed_count++));; esac
+      ;;
+    crush)
+      reinstall_crush
       case $? in 0) ((reinstalled_count++));; 1) ((failed_count++));; esac
       ;;
     esac

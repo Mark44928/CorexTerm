@@ -58,3 +58,29 @@ uninstall_crush() {
 	rm -f "$HOME/.local/bin/crush" &>>"$LOG_FILE" || true
 	return 0
 }
+
+# Update = re-fetch the latest Android tarball over the current binary.
+_update_crush() {
+	loading "Updating Crush" _update_crush_impl
+}
+
+_update_crush_impl() {
+	rm -f "$HOME/.local/bin/crush" &>>"$LOG_FILE"
+	_install_crush_impl
+	local rc=$?
+	[ $rc -eq 0 ] && log_success "Crush updated"
+	return $rc
+}
+
+update_crush() {
+	_check_update_needed "Crush" "$(_get_installed_version crush)" "$(_get_remote_github_version charmbracelet/crush)" _update_crush
+}
+
+reinstall_crush() {
+	loading "Reinstalling Crush" _reinstall_crush_impl
+}
+
+_reinstall_crush_impl() {
+	uninstall_crush
+	_install_crush_impl
+}
