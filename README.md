@@ -1,9 +1,9 @@
 # Core-Termux — Modular Dev Environment
 
 > **CorexTerm fork additions (Mark44928):**
-> - `core fleet` — catalogue of the 19-repo Mark44928 family (games, calculators, tools, themes)
-> - `core install mark` — clone the whole fleet into `~/Mark44928`
-> - `core install ai --muse-code` — Meta's Muse Code CLI, proot-patched for Android (SIGSYS fix)
+> - `corex fleet` — catalogue of the 19-repo Mark44928 family (games, calculators, tools, themes)
+> - `corex install mark` — clone the whole fleet into `~/Mark44928`
+> - `corex install ai --muse-code` — Meta's Muse Code CLI, proot-patched for Android (SIGSYS fix)
 >
 > Upstream: [DevCoreXOfficial/core-termux](https://github.com/DevCoreXOfficial/core-termux)
 
@@ -50,7 +50,7 @@
 
 <br>
 
-**CORE-TERMUX** is a _modular dev environment_ that turns Termux into a complete development workstation. Through a single core CLI, it provides a modular system that covers the full developer stack: programming languages, databases, AI agents, code editors, shell configuration, and automation — all manageable with simple, consistent commands like `core install`, `core update`, and `core uninstall`.
+**CORE-TERMUX** is a _modular dev environment_ that turns Termux into a complete development workstation. Through a single corex CLI, it provides a modular system that covers the full developer stack: programming languages, databases, AI agents, code editors, shell configuration, and automation — all manageable with simple, consistent commands like `corex install`, `corex update`, and `corex uninstall`.
 
 > [!IMPORTANT]
 > This project is designed exclusively for **Termux on Android** and is not supported on other platforms.
@@ -75,26 +75,26 @@ core
 
 | Command | Description |
 |---------|-------------|
-| [`core --version`](#core---version) | Show current version |
-| [`core agent`](#core-agent) | Local AI assistant & task agent |
-| [`core brain`](#core-brain) | Second brain — save and search memories |
-| [`core env`](#core-env) | Manage environment variables |
-| [`core install`](#core-install) | Install specific modules |
-| [`core show`](#core-show) | Show tool documentation |
-| [`core update`](#core-update) | Update modules or framework |
-| [`core uninstall`](#core-uninstall) | Remove installed modules |
-| [`core reinstall`](#core-reinstall) | Uninstall + reinstall modules |
-| [`core voice`](#core-voice) | Speech-to-agent via microphone |
-| [`core open`](#core-open) | Open documentation in browser |
-| [`core list`](#core-list) | List available tools in modules |
-| [`core pg`](#core-pg) | PostgreSQL database manager |
-| [`core init`](#core-init) | Configure existing projects |
+| [`corex --version`](#core---version) | Show current version |
+| [`corex agent`](#core-agent) | Local AI assistant & task agent |
+| [`corex brain`](#core-brain) | Second brain — save and search memories |
+| [`corex env`](#core-env) | Manage environment variables |
+| [`corex install`](#core-install) | Install specific modules |
+| [`corex show`](#core-show) | Show tool documentation |
+| [`corex update`](#core-update) | Update modules or framework |
+| [`corex uninstall`](#core-uninstall) | Remove installed modules |
+| [`corex reinstall`](#core-reinstall) | Uninstall + reinstall modules |
+| [`corex voice`](#core-voice) | Speech-to-agent via microphone |
+| [`corex open`](#core-open) | Open documentation in browser |
+| [`corex list`](#core-list) | List available tools in modules |
+| [`corex pg`](#core-pg) | PostgreSQL database manager |
+| [`corex init`](#core-init) | Configure existing projects |
 
 ---
 
 ## Common Modules
 
-These modules are available across most commands (`core list`, `core install`, `core update`, `core reinstall`, `core uninstall`, `core show`, and `core open`):
+These modules are available across most commands (`corex list`, `corex install`, `corex update`, `corex reinstall`, `corex uninstall`, `corex show`, and `corex open`):
 
 | Module | Description |
 |--------|-------------|
@@ -115,8 +115,8 @@ These modules are available across most commands (`core list`, `core install`, `
 The `ai` module installs AI-powered coding agents and assistants. Install all agents or pick specific ones with `--flag`:
 
 ```bash
-core install ai                    # Install all agents
-core install ai --opencode --ollama  # Install only OpenCode and Ollama
+corex install ai                    # Install all agents
+corex install ai --opencode --ollama  # Install only OpenCode and Ollama
 ```
 
 | Agent | Flag | Description |
@@ -163,12 +163,12 @@ core install ai --opencode --ollama  # Install only OpenCode and Ollama
 
 ## Detailed Commands
 
-### `core --version`
+### `corex --version`
 
 Display the installed version of Core-Termux.
 
 ```bash
-core --version
+corex --version
 ```
 
 **Output:**
@@ -178,17 +178,17 @@ core --version
 
 ---
 
-### `core agent`
+### `corex agent`
 
 Local AI assistant and task agent backed by an OpenAI-compatible endpoint (default: `gemma-4-e2b-it-cq4` served by Cactus Engine on `http://127.0.0.1:8000/v1`). `ask` answers questions with colored markdown; `run` is a full agent that writes files and runs commands on your machine. If the model server is down, the agent starts `cactus` in the background (logs → `~/.cache/core-termux/core-agent.log`) and stops it when you leave the interactive shell.
 
 ```bash
-core agent ask -p "Explain rsync"                     # One-shot question
-core agent run -p "create a backup script"            # One-shot task (files + commands)
-core agent ask                                        # Interactive chat shell
-core agent run                                        # Interactive agent shell
-core agent status                                     # Endpoint/model status
-core agent config                                     # Show or edit saved settings
+corex agent ask -p "Explain rsync"                     # One-shot question
+corex agent run -p "create a backup script"            # One-shot task (files + commands)
+corex agent ask                                        # Interactive chat shell
+corex agent run                                        # Interactive agent shell
+corex agent status                                     # Endpoint/model status
+corex agent config                                     # Show or edit saved settings
 ```
 
 **Options (ask & run):**
@@ -224,26 +224,26 @@ core agent config                                     # Show or edit saved setti
 **Example session:**
 
 ```bash
-$ core agent ask
+$ corex agent ask
 
     you ▸ explain git rebase vs merge
 
     git rebase rewrites the history of your current branch...
 ```
 
-> **Tip:** `core agent` also runs as a walkie agent — `walkie agent <channel> --cli core`.
+> **Tip:** `corex agent` also runs as a walkie agent — `walkie agent <channel> --cli core`.
 
 ---
 
-### `core env`
+### `corex env`
 
 Manage environment variables in your shell rc file (`.zshrc` or `.bashrc`). All operations are interactive.
 
 ```bash
-core env                     # Show help
-core env set                 # Add or update a variable (value is hidden while typing)
-core env unset               # Remove a variable (shows list to choose from)
-core env ls                  # List all user-defined variables
+corex env                     # Show help
+corex env set                 # Add or update a variable (value is hidden while typing)
+corex env unset               # Remove a variable (shows list to choose from)
+corex env ls                  # List all user-defined variables
 ```
 
 **Features:**
@@ -256,7 +256,7 @@ core env ls                  # List all user-defined variables
 **Example session:**
 
 ```bash
-$ core env set
+$ corex env set
 
     ┌─────────────────────────────────────────┐
     │         Set Environment Variable        │
@@ -272,7 +272,7 @@ $ core env set
     ✔ Variable OPENAI_API_KEY set in .zshrc
     • Run: source .zshrc to apply
 
-$ core env ls
+$ corex env ls
 
     ─────── Environment Variables ───────
 
@@ -287,25 +287,25 @@ $ core env ls
 
 ---
 
-### `core brain`
+### `corex brain`
 
 Save and search personal learnings and memories — your second brain in markdown files. All operations are local, synced optionally to a private GitHub repo.
 
 ```bash
-core brain                    # Dashboard with stats
-core brain init               # Initialize brain directory and GitHub repo
-core brain save               # Interactive: save a new memory
-core brain search <query>     # Search memories by keywords or tags
-core brain ls [category]      # List memories by category
-core brain edit               # Edit a memory in your $EDITOR
-core brain edit <slug>        # Edit a memory by slug name
-core brain delete             # Delete a memory permanently
-core brain show <slug>        # View a memory with its relations
-core brain reset              # Destroy the entire brain
-core brain graph              # Visual map of all connections
-core brain skill              # Create an AI skill from memories
-core brain relate             # Link two memories interactively
-core brain sync               # Push/pull to GitHub private repo
+corex brain                    # Dashboard with stats
+corex brain init               # Initialize brain directory and GitHub repo
+corex brain save               # Interactive: save a new memory
+corex brain search <query>     # Search memories by keywords or tags
+corex brain ls [category]      # List memories by category
+corex brain edit               # Edit a memory in your $EDITOR
+corex brain edit <slug>        # Edit a memory by slug name
+corex brain delete             # Delete a memory permanently
+corex brain show <slug>        # View a memory with its relations
+corex brain reset              # Destroy the entire brain
+corex brain graph              # Visual map of all connections
+corex brain skill              # Create an AI skill from memories
+corex brain relate             # Link two memories interactively
+corex brain sync               # Push/pull to GitHub private repo
 ```
 
 **Memory format (AI-consumable markdown):**
@@ -335,7 +335,7 @@ After hours of testing, the combination that worked...
 **Example session:**
 
 ```bash
-$ core brain save
+$ corex brain save
 
     ┌─────────────────────────────────────────┐
     │            Save a New Memory            │
@@ -364,23 +364,23 @@ $ core brain save
 
 ---
 
-### `core voice`
+### `corex voice`
 
 Capture voice from the microphone, review it in nvim, and launch an AI agent.
 
 ```bash
-core voice                    # Show help
-core voice <agent>            # Capture → nvim → launch agent
-core voice text               # Capture → nvim → print to stdout
-core voice !                  # Alias for 'text'
+corex voice                    # Show help
+corex voice <agent>            # Capture → nvim → launch agent
+corex voice text               # Capture → nvim → print to stdout
+corex voice !                  # Alias for 'text'
 ```
 
 **Requirements:**
 - Termux:API package: `pkg install termux-api`
-- Neovim for editing: `core install editor`
+- Neovim for editing: `corex install editor`
 - Termux:API app: https://devcorex-web.vercel.app/termux/api
 
-> **Note:** `core voice` automatically runs `termux-api-start` before capturing audio to ensure the Termux:API service is running.
+> **Note:** `corex voice` automatically runs `termux-api-start` before capturing audio to ensure the Termux:API service is running.
 
 **Supported agents:**
 
@@ -404,7 +404,7 @@ core voice !                  # Alias for 'text'
 **Example session:**
 
 ```bash
-$ core voice opencode
+$ corex voice opencode
 
     ➜ Listening through the microphone...
     ➜ Review the prompt in nvim, fix mistakes, then save and quit
@@ -415,49 +415,49 @@ $ core voice opencode
 
 ---
 
-### `core show`
+### `corex show`
 
 Display help documentation for any installed tool. Documentation is loaded from the tool's `README.md` file in its module directory.
 
 ```bash
-core show                    # Show help
-core show <module>           # List all tools in a module
-core show <module> --<tool>  # Show specific tool documentation
+corex show                    # Show help
+corex show <module>           # List all tools in a module
+corex show <module> --<tool>  # Show specific tool documentation
 ```
 
 **Examples:**
 
 ```bash
-core show ai --opencode      # Show OpenCode documentation
-core show db --postgresql    # Show PostgreSQL documentation
-core show npm --typescript   # Show TypeScript documentation
+corex show ai --opencode      # Show OpenCode documentation
+corex show db --postgresql    # Show PostgreSQL documentation
+corex show npm --typescript   # Show TypeScript documentation
 ```
 
 **Colorized output:** If `bat` is installed, documentation is displayed with syntax highlighting. Otherwise, plain text is shown.
 
 ---
 
-### `core list`
+### `corex list`
 
 List available tools in a module and their installation status.
 
 ```bash
-core list                     # Show help
-core list <module>            # List tools in specific module
+corex list                     # Show help
+corex list <module>            # List tools in specific module
 ```
 
 All modules from [Common Modules](#common-modules) are valid targets.
 
 ---
 
-### `core install`
+### `corex install`
 
 Install individual modules or specific tools within modules.
 
 ```bash
-core install                  # Show help
-core install <module>         # Install entire module
-core install <module> --tool1 --tool2  # Install specific tools
+corex install                  # Show help
+corex install <module>         # Install entire module
+corex install <module> --tool1 --tool2  # Install specific tools
 ```
 
 All modules from [Common Modules](#common-modules) are valid targets.
@@ -465,135 +465,135 @@ All modules from [Common Modules](#common-modules) are valid targets.
 **Install entire module:**
 
 ```bash
-core install ai               # Install all AI tools
-core install db               # Install all databases
-core install dev              # Install all development tools
+corex install ai               # Install all AI tools
+corex install db               # Install all databases
+corex install dev              # Install all development tools
 ```
 
 **Install specific tools:**
 
 ```bash
-core install ai --qwen-code --ollama          # Install only Qwen Code and Ollama
-core install db --postgresql --sqlite         # Install only PostgreSQL and SQLite
-core install dev --gh --fzf --jq              # Install only gh, fzf, and jq
-core install npm --typescript --prettier      # Install only TypeScript and Prettier
+corex install ai --qwen-code --ollama          # Install only Qwen Code and Ollama
+corex install db --postgresql --sqlite         # Install only PostgreSQL and SQLite
+corex install dev --gh --fzf --jq              # Install only gh, fzf, and jq
+corex install npm --typescript --prettier      # Install only TypeScript and Prettier
 ```
 
-> **Tip:** Run `core list <module>` to see all available tools and their flags.
+> **Tip:** Run `corex list <module>` to see all available tools and their flags.
 
 ---
 
-### `core update`
+### `corex update`
 
 Update modules or the complete framework.
 
 ```bash
-core update                   # Show help
-core update <target>          # Update specific target
-core update <target> --tool1 --tool2  # Update specific tools
-core update core              # Update framework only
+corex update                   # Show help
+corex update <target>          # Update specific target
+corex update <target> --tool1 --tool2  # Update specific tools
+corex update corex              # Update framework only
 ```
 
-In addition to all [Common Modules](#common-modules), `core update` also supports:
+In addition to all [Common Modules](#common-modules), `corex update` also supports:
 
 | Target | Description |
 |--------|-------------|
-| `core` | Core-Termux framework only |
+| `corex` | Core-Termux framework only |
 
 **Update entire module:**
 
 ```bash
-core update ai               # Update all AI tools
-core update db               # Update all databases
+corex update ai               # Update all AI tools
+corex update db               # Update all databases
 ```
 
 **Update specific tools:**
 
 ```bash
-core update ai --qwen-code --ollama          # Update only Qwen Code and Ollama
-core update db --postgresql --sqlite         # Update only PostgreSQL and SQLite
-core update dev --gh --fzf --jq             # Update only gh, fzf, and jq
+corex update ai --qwen-code --ollama          # Update only Qwen Code and Ollama
+corex update db --postgresql --sqlite         # Update only PostgreSQL and SQLite
+corex update dev --gh --fzf --jq             # Update only gh, fzf, and jq
 ```
 
 ---
 
-### `core uninstall`
+### `corex uninstall`
 
 Remove installed modules or specific tools.
 
 ```bash
-core uninstall                # Show help
-core uninstall <target>       # Uninstall specific target
-core uninstall <target> --tool1 --tool2  # Uninstall specific tools
+corex uninstall                # Show help
+corex uninstall <target>       # Uninstall specific target
+corex uninstall <target> --tool1 --tool2  # Uninstall specific tools
 ```
 
-In addition to all [Common Modules](#common-modules), `core uninstall` supports per-module and per-tool removal. No "uninstall all" — remove only what you need.
+In addition to all [Common Modules](#common-modules), `corex uninstall` supports per-module and per-tool removal. No "uninstall all" — remove only what you need.
 
 **Uninstall specific tools:**
 
 ```bash
-core uninstall ai --qwen-code --ollama        # Uninstall only Qwen Code and Ollama
-core uninstall db --postgresql --sqlite       # Uninstall only PostgreSQL and SQLite
-core uninstall dev --gh --fzf                 # Uninstall only gh and fzf
+corex uninstall ai --qwen-code --ollama        # Uninstall only Qwen Code and Ollama
+corex uninstall db --postgresql --sqlite       # Uninstall only PostgreSQL and SQLite
+corex uninstall dev --gh --fzf                 # Uninstall only gh and fzf
 ```
 
 ---
 
-### `core reinstall`
+### `corex reinstall`
 
 Reinstall modules or specific tools — uninstalls then installs from scratch.
 
 ```bash
-core reinstall                # Show help
-core reinstall <target>       # Reinstall specific target
-core reinstall <target> --tool1 --tool2  # Reinstall specific tools
+corex reinstall                # Show help
+corex reinstall <target>       # Reinstall specific target
+corex reinstall <target> --tool1 --tool2  # Reinstall specific tools
 ```
 
-In addition to all [Common Modules](#common-modules), `core reinstall` supports per-module and per-tool reinstallation. No "reinstall all".
+In addition to all [Common Modules](#common-modules), `corex reinstall` supports per-module and per-tool reinstallation. No "reinstall all".
 
 **Reinstall specific tools:**
 
 ```bash
-core reinstall ai --opencode --ollama       # Reinstall only OpenCode and Ollama
-core reinstall db --postgresql --sqlite     # Reinstall only PostgreSQL and SQLite
-core reinstall dev --gh --fzf               # Reinstall only gh and fzf
+corex reinstall ai --opencode --ollama       # Reinstall only OpenCode and Ollama
+corex reinstall db --postgresql --sqlite     # Reinstall only PostgreSQL and SQLite
+corex reinstall dev --gh --fzf               # Reinstall only gh and fzf
 ```
 
 ---
 
-### `core open`
+### `corex open`
 
 Open official documentation in browser
 
 ```bash
-core open                     # Show help
-core open <target>            # Open official documentation in browser
+corex open                     # Show help
+corex open <target>            # Open official documentation in browser
 ```
 
 All [Common Modules](#common-modules) are valid targets, plus:
 
 | Target | Description |
 |--------|-------------|
-| `core` | Core-Termux documentation |
+| `corex` | Core-Termux documentation |
 | `devcorex` | DevCoreX official website |
 
 ---
 
-### `core pg`
+### `corex pg`
 
 PostgreSQL database manager.
 
 ```bash
-core pg                       # Show help
-core pg start                 # Start server
-core pg stop                  # Stop server
-core pg restart               # Restart server
-core pg status                # Check status
-core pg init                  # Initialize database
-core pg create <name>         # Create database
-core pg drop <name>           # Drop database
-core pg list                  # List databases
-core pg shell                 # Open psql console
+corex pg                       # Show help
+corex pg start                 # Start server
+corex pg stop                  # Stop server
+corex pg restart               # Restart server
+corex pg status                # Check status
+corex pg init                  # Initialize database
+corex pg create <name>         # Create database
+corex pg drop <name>           # Drop database
+corex pg list                  # List databases
+corex pg shell                 # Open psql console
 ```
 
 **Features:**
@@ -603,13 +603,13 @@ core pg shell                 # Open psql console
 
 ---
 
-### `core init`
+### `corex init`
 
 Configure existing projects with predefined dependencies, folder structure, and tooling. Detects your package manager (npm, pnpm, yarn, or bun) and installs dependencies accordingly.
 
 ```bash
-core init                     # Auto-detect project type and configure
-core init <template>          # Configure with specific template
+corex init                     # Auto-detect project type and configure
+corex init <template>          # Configure with specific template
 ```
 
 **What it does:**
@@ -632,16 +632,16 @@ core init <template>          # Configure with specific template
 **Usage:**
 
 ```bash
-cd my-next-app && core init next
-cd my-react-app && core init react
-cd api && core init express
-cd backend && core init nest
+cd my-next-app && corex init next
+cd my-react-app && corex init react
+cd api && corex init express
+cd backend && corex init nest
 ```
 
 **Example:**
 
 ```bash
-$ cd my-next-app && core init next
+$ cd my-next-app && corex init next
 
 ──────────────────────────────────────────────────────────────
 ╭────────────────────────────────╮
@@ -679,11 +679,11 @@ $ cd my-next-app && core init next
 
 ## Template Details
 
-### Next.js (`core init next`)
+### Next.js (`corex init next`)
 
 **Turbopack & LightningCSS Support:**
 
-When running in Termux, `core init next` offers optional Turbopack support (the native Rust-based bundler for Next.js). If the glibc toolchain is installed (`core install npm --turbopack`), you can enable Turbopack for faster dev/build times. The installer also adds platform-specific native bindings for LightningCSS and Tailwind CSS.
+When running in Termux, `corex init next` offers optional Turbopack support (the native Rust-based bundler for Next.js). If the glibc toolchain is installed (`corex install npm --turbopack`), you can enable Turbopack for faster dev/build times. The installer also adds platform-specific native bindings for LightningCSS and Tailwind CSS.
 
 **Installed dependencies:**
 ```json
@@ -716,7 +716,7 @@ When running in Termux, `core init next` offers optional Turbopack support (the 
 
 ---
 
-### React + Vite (`core init react`)
+### React + Vite (`corex init react`)
 
 **Same dependencies as Next.js** (except Next.js-specific configs)
 
@@ -726,7 +726,7 @@ When running in Termux, `core init next` offers optional Turbopack support (the 
 
 ---
 
-### Express.js (`core init express`)
+### Express.js (`corex init express`)
 
 **Dependencies:**
 ```
@@ -792,7 +792,7 @@ src/
 
 ---
 
-### NestJS (`core init nest`)
+### NestJS (`corex init nest`)
 
 **Dependencies:**
 ```
@@ -809,7 +809,7 @@ bcryptjs, helmet, cloudinary
 The `lang` module installs the following programming languages and runtimes via `pkg`:
 
 ```bash
-core install lang
+corex install lang
 ```
 
 | Language/Runtime | Package | Description |
@@ -830,7 +830,7 @@ core install lang
 The `dev` module installs the following development utilities via `pkg` (or compiled from source where noted):
 
 ```bash
-core install dev
+corex install dev
 ```
 
 | Tool | Package | Description |
@@ -865,7 +865,7 @@ core install dev
 The `npm` module installs the following global npm packages:
 
 ```bash
-core install npm
+corex install npm
 ```
 
 | Package | Command | Description |
@@ -884,10 +884,10 @@ core install npm
 
 **Turbopack Installation:**
 ```bash
-core install npm --turbopack
+corex install npm --turbopack
 ```
 
-> **Note:** Turbopack requires the glibc toolchain to run on Termux. When enabled, `core init next` will configure your project with Turbopack for faster development and build times.
+> **Note:** Turbopack requires the glibc toolchain to run on Termux. When enabled, `corex init next` will configure your project with Turbopack for faster development and build times.
 
 ---
 
@@ -897,7 +897,7 @@ The `editor` module installs **Neovim** with a custom configuration based on [Nv
 
 **Installation:**
 ```bash
-core install editor
+corex install editor
 ```
 
 **Features:**
@@ -998,7 +998,7 @@ table_end
 
 ## Banner Tips
 
-Every time you open a new Termux session (or run the banner), Core-Termux shows a random tip to help you discover features you might not know about. Tips cover all modules: installing tools, using `core brain`, managing databases, voice commands, project initialization, and more.
+Every time you open a new Termux session (or run the banner), Core-Termux shows a random tip to help you discover features you might not know about. Tips cover all modules: installing tools, using `corex brain`, managing databases, voice commands, project initialization, and more.
 
 The tip system:
 - Picks a random tip from a pool of 65+ tips on each session
@@ -1148,7 +1148,7 @@ The framework checks for updates automatically:
 
 - **Frequency:** Once every 24 hours
 - **Impact:** None (runs in background)
-- **Notification:** Shown when running `core` if new version exists
+- **Notification:** Shown when running `corex` if new version exists
 
 ```bash
 $ core
@@ -1157,13 +1157,13 @@ $ core
 
 ⚠ New version available: 4.27.1 (current: 4.27.0)
 
-➜ Run: core update core to update
+➜ Run: corex update corex to update
 ```
 
 To update:
 
 ```bash
-core update core
+corex update core
 ```
 
 ---
@@ -1211,26 +1211,26 @@ $ pwd
 ### Install specific modules
 
 ```bash
-core install db
-core install shell
-core install npm
+corex install db
+corex install shell
+corex install npm
 ```
 
 ### Install specific tools within a module
 
 ```bash
-core list ai                                    # See available AI tools
-core install ai --qwen-code --ollama            # Install only Qwen Code and Ollama
-core install dev --gh --fzf --jq                # Install only gh, fzf, and jq
-core install npm --typescript --prettier        # Install only TypeScript and Prettier
+corex list ai                                    # See available AI tools
+corex install ai --qwen-code --ollama            # Install only Qwen Code and Ollama
+corex install dev --gh --fzf --jq                # Install only gh, fzf, and jq
+corex install npm --typescript --prettier        # Install only TypeScript and Prettier
 ```
 
 ### Reinstall
 
 ```bash
-core reinstall ai             # Reinstall all AI agents
-core reinstall shell          # Reinstall ZSH + plugins
-core reinstall ai --opencode --ollama  # Reinstall specific tools
+corex reinstall ai             # Reinstall all AI agents
+corex reinstall shell          # Reinstall ZSH + plugins
+corex reinstall ai --opencode --ollama  # Reinstall specific tools
 ```
 
 ### Configure Next.js project
@@ -1238,40 +1238,40 @@ core reinstall ai --opencode --ollama  # Reinstall specific tools
 ```bash
 npx create-next-app@latest my-app
 cd my-app
-core init next
+corex init next
 ```
 
 ### Manage PostgreSQL
 
 ```bash
-core pg init              # First time
-core pg start             # Start
-core pg create mydb       # Create database
-core pg shell             # Open psql
-core pg stop              # Stop
+corex pg init              # First time
+corex pg start             # Start
+corex pg create mydb       # Create database
+corex pg shell             # Open psql
+corex pg stop              # Stop
 ```
 
 ### Update
 
 ```bash
-core update core          # Framework only
-core update shell         # ZSH plugins only
-core update ai --qwen     # Specific AI tool only
+corex update corex          # Framework only
+corex update shell         # ZSH plugins only
+corex update ai --qwen     # Specific AI tool only
 ```
 
 ### Uninstall
 
 ```bash
-core uninstall npm        # Remove Node.js modules
-core uninstall ai --ollama   # Remove only Ollama
+corex uninstall npm        # Remove Node.js modules
+corex uninstall ai --ollama   # Remove only Ollama
 ```
 
 ### List available tools
 
 ```bash
-core list ai              # List all AI tools and their status
-core list dev             # List all development tools
-core list db              # List all databases
+corex list ai              # List all AI tools and their status
+corex list dev             # List all development tools
+corex list db              # List all databases
 ```
 
 ---

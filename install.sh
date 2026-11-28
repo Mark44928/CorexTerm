@@ -73,7 +73,7 @@ separator() {
 banner() {
   echo
   echo -e "  ${P_BORDER}┌────────────────────────────────────┐${P_NC}"
-  echo -e "  ${P_BORDER}│${P_NC}        ${P_PRIMARY}  ◈ CORE-TERMUX ◈${P_NC}           ${P_BORDER}│${P_NC}"
+  echo -e "  ${P_BORDER}│${P_NC}        ${P_PRIMARY}  ◈ CODEXTERM ◈${P_NC}           ${P_BORDER}│${P_NC}"
   echo -e "  ${P_BORDER}│${P_NC} ${P_DIM}Modular Dev Environment for Termux${P_NC} ${P_BORDER}│${P_NC}"
   echo -e "  ${P_BORDER}└────────────────────────────────────┘${P_NC}"
   echo
@@ -233,11 +233,11 @@ clone_repo() {
 create_symlink() {
   log_step 4 "Creating core command"
 
-  rm -f "$PREFIX/bin/core"
-  ln -sf "$CORE_DATA/core/bin/core" "$PREFIX/bin/core"
+  rm -f "$PREFIX/bin/core" "$PREFIX/bin/corex"
+  ln -sf "$CORE_DATA/core/bin/core" "$PREFIX/bin/corex"
 
-  if [[ -L "$PREFIX/bin/core" ]]; then
-    log_ok "Symlink created: core → ${CORE_DATA}/core/bin/core"
+  if [[ -L "$PREFIX/bin/corex" ]]; then
+    log_ok "Symlink created: corex → ${CORE_DATA}/core/bin/core"
   else
     log_fail "Failed to create symlink"
     return 1
