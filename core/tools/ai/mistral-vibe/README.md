@@ -22,19 +22,19 @@ Mistral Vibe is a command-line coding assistant powered by Mistral's models. It 
 ## Install
 
 ```bash
-core install ai --mistral-vibe
+corex install ai --mistral-vibe
 ```
 
 ## Uninstall
 
 ```bash
-core uninstall ai --mistral-vibe
+corex uninstall ai --mistral-vibe
 ```
 
 ## Update
 
 ```bash
-core update ai --mistral-vibe
+corex update ai --mistral-vibe
 ```
 
 ## Notes

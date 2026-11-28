@@ -23,19 +23,19 @@ OpenClaw is a Personal AI Assistant. It provides a unified interface for interac
 ## Install
 
 ```bash
-core install ai --openclaw
+corex install ai --openclaw
 ```
 
 ## Uninstall
 
 ```bash
-core uninstall ai --openclaw
+corex uninstall ai --openclaw
 ```
 
 ## Update
 
 ```bash
-core update ai --openclaw
+corex update ai --openclaw
 ```
 
 ## Notes

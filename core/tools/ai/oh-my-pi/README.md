@@ -41,10 +41,10 @@ Installs omp inside an Ubuntu 24.04 container via proot-distro, with a thin wrap
 ## Commands
 
 ```bash
-core install ai --oh-my-pi
-core uninstall ai --oh-my-pi
-core update ai --oh-my-pi
-core reinstall ai --oh-my-pi
+corex install ai --oh-my-pi
+corex uninstall ai --oh-my-pi
+corex update ai --oh-my-pi
+corex reinstall ai --oh-my-pi
 ```
 
 ## Usage

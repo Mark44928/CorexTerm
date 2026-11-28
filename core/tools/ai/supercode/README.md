@@ -32,19 +32,19 @@ Key features:
 ## Install
 
 ```bash
-core install ai --supercode
+corex install ai --supercode
 ```
 
 ## Uninstall
 
 ```bash
-core uninstall ai --supercode
+corex uninstall ai --supercode
 ```
 
 ## Update
 
 ```bash
-core update ai --supercode
+corex update ai --supercode
 ```
 
 ## Usage

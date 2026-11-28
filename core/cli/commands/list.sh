@@ -9,7 +9,7 @@ list_main() {
     echo
     box "Core List"
     echo
-    log_info "Usage: core list <target>"
+    log_info "Usage: corex list <target>"
     echo
     log_info "Available targets:"
     echo
@@ -57,7 +57,7 @@ list_main() {
       ;;
     *)
       log_warn "Unknown list target: $arg"
-      echo "Run 'core list' to see available targets"
+      echo "Run 'corex list' to see available targets"
       ;;
     esac
   done
@@ -83,8 +83,8 @@ _list_lang() {
   table_end
 
   echo
-  log_info "Install specific: ${D_CYAN}core install lang --nodejs --python${NC}"
-  log_info "Install all: ${D_CYAN}core install lang${NC}"
+  log_info "Install specific: ${D_CYAN}corex install lang --nodejs --python${NC}"
+  log_info "Install all: ${D_CYAN}corex install lang${NC}"
   echo
 }
 
@@ -105,8 +105,8 @@ _list_db() {
   table_end
 
   echo
-  log_info "Install specific: ${D_CYAN}core install db --postgresql --sqlite${NC}"
-  log_info "Install all: ${D_CYAN}core install db${NC}"
+  log_info "Install specific: ${D_CYAN}corex install db --postgresql --sqlite${NC}"
+  log_info "Install all: ${D_CYAN}corex install db${NC}"
   echo
 }
 
@@ -160,8 +160,8 @@ _list_ai() {
   table_end
 
   echo
-  log_info "Install specific: ${D_CYAN}core install ai --opencode --engram${NC}"
-  log_info "Install all: ${D_CYAN}core install ai${NC}"
+  log_info "Install specific: ${D_CYAN}corex install ai --opencode --engram${NC}"
+  log_info "Install all: ${D_CYAN}corex install ai${NC}"
   echo
 }
 
@@ -179,8 +179,8 @@ _list_editor() {
   table_end
 
   echo
-  log_info "Install specific: ${D_CYAN}core install editor --neovim${NC}"
-  log_info "Install all: ${D_CYAN}core install editor${NC}"
+  log_info "Install specific: ${D_CYAN}corex install editor --neovim${NC}"
+  log_info "Install all: ${D_CYAN}corex install editor${NC}"
   echo
 }
 
@@ -218,8 +218,8 @@ _list_dev() {
   table_end
 
   echo
-  log_info "Install specific: ${D_CYAN}core install dev --gh --fzf --jq${NC}"
-  log_info "Install all: ${D_CYAN}core install dev${NC}"
+  log_info "Install specific: ${D_CYAN}corex install dev --gh --fzf --jq${NC}"
+  log_info "Install all: ${D_CYAN}corex install dev${NC}"
   echo
 }
 
@@ -246,8 +246,8 @@ _list_npm() {
   table_end
 
   echo
-  log_info "Install specific: ${D_CYAN}core install npm --typescript --prettier${NC}"
-  log_info "Install all: ${D_CYAN}core install npm${NC}"
+  log_info "Install specific: ${D_CYAN}corex install npm --typescript --prettier${NC}"
+  log_info "Install all: ${D_CYAN}corex install npm${NC}"
   echo
 }
 
@@ -273,8 +273,8 @@ _list_shell() {
   table_end
 
   echo
-  log_info "Install specific: ${D_CYAN}core install shell --powerlevel10k --fzf-tab${NC}"
-  log_info "Install all: ${D_CYAN}core install shell${NC}"
+  log_info "Install specific: ${D_CYAN}corex install shell --powerlevel10k --fzf-tab${NC}"
+  log_info "Install all: ${D_CYAN}corex install shell${NC}"
   echo
 }
 
@@ -294,8 +294,8 @@ _list_ui() {
   table_end
 
   echo
-  log_info "Install specific: ${D_CYAN}core install ui --font --extra-keys${NC}"
-  log_info "Install all: ${D_CYAN}core install ui${NC}"
+  log_info "Install specific: ${D_CYAN}corex install ui --font --extra-keys${NC}"
+  log_info "Install all: ${D_CYAN}corex install ui${NC}"
   echo
 }
 
@@ -312,8 +312,8 @@ _list_auto() {
   table_end
 
   echo
-  log_info "Install specific: ${D_CYAN}core install auto --n8n${NC}"
-  log_info "Install all: ${D_CYAN}core install auto${NC}"
+  log_info "Install specific: ${D_CYAN}corex install auto --n8n${NC}"
+  log_info "Install all: ${D_CYAN}corex install auto${NC}"
   echo
 }
 

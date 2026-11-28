@@ -29,7 +29,7 @@ CorexTerm ships a Termux-adapted build that adds:
 ## Install
 
 ```bash
-core install ai --walkie
+corex install ai --walkie
 ```
 
 Installs walkie-sh into `~/.local/share/core-termux-data/walkie` (falls back to a global npm install if the local one fails), applies all Termux patches, generates agent wrappers, and installs the `walkie` launcher in `$PREFIX/bin`.
@@ -37,13 +37,13 @@ Installs walkie-sh into `~/.local/share/core-termux-data/walkie` (falls back to 
 ## Uninstall
 
 ```bash
-core uninstall ai --walkie
+corex uninstall ai --walkie
 ```
 
 ## Update
 
 ```bash
-core update ai --walkie
+corex update ai --walkie
 ```
 
 ## Usage
@@ -79,6 +79,6 @@ Notes:
 
 - Run agents in separate terminals (or in the background) — each `walkie agent` process is one agent participant.
 - `supercode` and `freebuff` have no headless prompt flag; walkie falls back to a positional prompt, which may open their interactive TUI.
-- `core` runs headless as `core agent run -p <prompt> -y` (commands are auto-approved); agent installers remove the walkie wrapper on uninstall, so `core reinstall <agent>` never mistakes an orphaned wrapper for a still-installed binary.
+- `core` runs headless as `core agent run -p <prompt> -y` (commands are auto-approved); agent installers remove the walkie wrapper on uninstall, so `corex reinstall <agent>` never mistakes an orphaned wrapper for a still-installed binary.
 - `mmx` is a generation CLI, not a chat agent: walkie drives it with `mmx text chat --message <prompt>`.
 - Ollama is a local server, not a chat CLI: `--cli ollama` talks to the Ollama HTTP API directly.

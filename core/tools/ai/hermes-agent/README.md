@@ -28,19 +28,19 @@ The self-improving AI agent built by Nous Research. It's the only agent with a b
 # Install
 
 ```bash
-core install ai --hermes-agent
+corex install ai --hermes-agent
 ```
 
 # Uninstall
 
 ```bash
-core uninstall ai --hermes-agent
+corex uninstall ai --hermes-agent
 ```
 
 # Update
 
 ```bash
-core update ai --hermes-agent
+corex update ai --hermes-agent
 ```
 
 # Notes

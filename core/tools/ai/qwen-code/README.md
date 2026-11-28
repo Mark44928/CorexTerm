@@ -22,19 +22,19 @@ Qwen Code CLI is an AI-powered coding assistant developed by Alibaba Cloud. It p
 ## Install
 
 ```bash
-core install ai --qwen-code
+corex install ai --qwen-code
 ```
 
 ## Uninstall
 
 ```bash
-core uninstall ai --qwen-code
+corex uninstall ai --qwen-code
 ```
 
 ## Update
 
 ```bash
-core update ai --qwen-code
+corex update ai --qwen-code
 ```
 
 ## Notes

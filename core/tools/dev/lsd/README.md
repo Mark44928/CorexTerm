@@ -20,19 +20,19 @@ LSD (LSDeluxe) is a modern replacement for the `ls` command written in Rust. It 
 ## Install
 
 ```bash
-core install dev --lsd
+corex install dev --lsd
 ```
 
 ## Uninstall
 
 ```bash
-core uninstall dev --lsd
+corex uninstall dev --lsd
 ```
 
 ## Update
 
 ```bash
-core update dev --lsd
+corex update dev --lsd
 ```
 
 ## Notes

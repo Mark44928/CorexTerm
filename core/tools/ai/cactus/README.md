@@ -45,7 +45,7 @@ They are separate PyPI packages and separate tools. This tool (`core/tools/ai/ca
 Cactus Engine is Python-based and ships only glibc (manylinux) wheels. Termux's native Android (bionic) Python rejects manylinux wheels, so a plain native Termux install is impossible. This installer adapts the **runtime environment**, not the tool: it installs the official wheels into a glibc-resident Python instead of trying to compile anything.
 
 ```bash
-core install ai --cactus
+corex install ai --cactus
 ```
 
 You will be prompted to choose:
@@ -87,8 +87,8 @@ cactus transcribe <audio-file>
 ## Uninstall / Update
 
 ```bash
-core uninstall ai --cactus
-core update ai --cactus
+corex uninstall ai --cactus
+corex update ai --cactus
 ```
 
 ## Notes

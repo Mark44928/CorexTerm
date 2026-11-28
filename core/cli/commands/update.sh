@@ -9,8 +9,8 @@ update_main() {
     echo
     box "Core Update"
     echo
-    log_info "Usage: core update <target>"
-    log_info "Usage: core update <target> --tool1 --tool2"
+    log_info "Usage: corex update <target>"
+    log_info "Usage: corex update <target> --tool1 --tool2"
     echo
     log_info "Available targets:"
     echo
@@ -27,9 +27,9 @@ update_main() {
     echo
     log_info "Update specific tools with flags:"
     echo
-    list_item "core update ai --qwen-code --ollama"
-    list_item "core update db --postgresql --sqlite"
-    list_item "Run ${D_CYAN}core list <target>${D_NC} to see all available tools"
+    list_item "corex update ai --qwen-code --ollama"
+    list_item "corex update db --postgresql --sqlite"
+    list_item "Run ${D_CYAN}corex list <target>${D_NC} to see all available tools"
     echo
     return
   fi
@@ -50,7 +50,7 @@ update_main() {
   # If no module target specified, show error
   if [[ -z "$module_target" ]]; then
     log_error "No target specified"
-    echo "Run 'core update' to see available targets"
+    echo "Run 'corex update' to see available targets"
     return 1
   fi
 
@@ -109,7 +109,7 @@ _update_full_module() {
     ;;
   *)
     log_warn "Unknown update target: $target"
-    echo "Run 'core update' to see available targets"
+    echo "Run 'corex update' to see available targets"
     ;;
   esac
 }
@@ -725,7 +725,7 @@ _update_specific_tools() {
     ;;
   *)
     log_warn "Unknown update target: $module"
-    echo "Run 'core update' to see available targets"
+    echo "Run 'corex update' to see available targets"
     ;;
   esac
 }

@@ -20,19 +20,19 @@ Clang is a C, C++, and Objective-C compiler which aims to deliver amazingly fast
 ## Install
 
 ```bash
-core install lang --clang
+corex install lang --clang
 ```
 
 ## Uninstall
 
 ```bash
-core uninstall lang --clang
+corex uninstall lang --clang
 ```
 
 ## Update
 
 ```bash
-core update lang --clang
+corex update lang --clang
 ```
 
 ## Notes

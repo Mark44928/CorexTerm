@@ -19,19 +19,19 @@ Configure a custom banner for Termux using CorexTerm. This package allows you to
 ## Install
 
 ```bash
-core install ui --banner
+corex install ui --banner
 ```
 
 ## Uninstall
 
 ```bash
-core uninstall ui --banner
+corex uninstall ui --banner
 ```
 
 ## Update
 
 ```bash
-core update ui --banner
+corex update ui --banner
 ```
 
 ## Notes

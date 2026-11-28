@@ -20,19 +20,19 @@ PSQL Format is a SQL formatter specifically designed for PostgreSQL queries. It 
 ## Install
 
 ```bash
-core install npm --psqlformat
+corex install npm --psqlformat
 ```
 
 ## Uninstall
 
 ```bash
-core uninstall npm --psqlformat
+corex uninstall npm --psqlformat
 ```
 
 ## Update
 
 ```bash
-core update npm --psqlformat
+corex update npm --psqlformat
 ```
 
 ## Notes

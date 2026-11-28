@@ -20,19 +20,19 @@ Vercel CLI allows you to deploy frontend applications and serverless functions t
 ## Install
 
 ```bash
-core install npm --vercel
+corex install npm --vercel
 ```
 
 ## Uninstall
 
 ```bash
-core uninstall npm --vercel
+corex uninstall npm --vercel
 ```
 
 ## Update
 
 ```bash
-core update npm --vercel
+corex update npm --vercel
 ```
 
 ## Notes

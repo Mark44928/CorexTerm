@@ -20,19 +20,19 @@ GitHub CLI brings GitHub to your terminal. Manage issues, pull requests, reposit
 ## Install
 
 ```bash
-core install dev --gh
+corex install dev --gh
 ```
 
 ## Uninstall
 
 ```bash
-core uninstall dev --gh
+corex uninstall dev --gh
 ```
 
 ## Update
 
 ```bash
-core update dev --gh
+corex update dev --gh
 ```
 
 ## Notes

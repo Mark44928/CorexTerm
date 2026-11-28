@@ -22,19 +22,19 @@ OpenClaude is an open source Claude Code alternative. It provides a CLI interfac
 ## Install
 
 ```bash
-core install ai --openclaude
+corex install ai --openclaude
 ```
 
 ## Uninstall
 
 ```bash
-core uninstall ai --openclaude
+corex uninstall ai --openclaude
 ```
 
 ## Update
 
 ```bash
-core update ai --openclaude
+corex update ai --openclaude
 ```
 
 ## Notes

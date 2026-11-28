@@ -20,19 +20,19 @@ Zsh-history-substring-search allows you to search through your ZSH history by ty
 ## Install
 
 ```bash
-core install shell --history-substring
+corex install shell --history-substring
 ```
 
 ## Uninstall
 
 ```bash
-core uninstall shell --history-substring
+corex uninstall shell --history-substring
 ```
 
 ## Update
 
 ```bash
-core update shell --history-substring
+corex update shell --history-substring
 ```
 
 ## Notes

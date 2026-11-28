@@ -20,19 +20,19 @@ ImageMagick is a free, open-source software suite for displaying, converting, an
 ## Install
 
 ```bash
-core install dev --imagemagick
+corex install dev --imagemagick
 ```
 
 ## Uninstall
 
 ```bash
-core uninstall dev --imagemagick
+corex uninstall dev --imagemagick
 ```
 
 ## Update
 
 ```bash
-core update dev --imagemagick
+corex update dev --imagemagick
 ```
 
 ## Notes

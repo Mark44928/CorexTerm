@@ -20,19 +20,19 @@ fzf is a general-purpose command-line fuzzy finder. It is an interactive filter 
 ## Install
 
 ```bash
-core install dev --fzf
+corex install dev --fzf
 ```
 
 ## Uninstall
 
 ```bash
-core uninstall dev --fzf
+corex uninstall dev --fzf
 ```
 
 ## Update
 
 ```bash
-core update dev --fzf
+corex update dev --fzf
 ```
 
 ## Notes

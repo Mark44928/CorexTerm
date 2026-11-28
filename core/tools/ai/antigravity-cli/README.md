@@ -20,19 +20,19 @@ Antigravity CLI is the lightweight, fast, terminal-first surface to work with An
 ## Install
 
 ```bash
-core install ai --antigravity-cli
+corex install ai --antigravity-cli
 ```
 
 ## Uninstall
 
 ```bash
-core uninstall ai --antigravity-cli
+corex uninstall ai --antigravity-cli
 ```
 
 ## Update
 
 ```bash
-core update ai --antigravity-cli
+corex update ai --antigravity-cli
 ```
 
 ## Notes

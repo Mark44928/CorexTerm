@@ -20,19 +20,19 @@ MariaDB is a community-developed, commercially supported fork of the MySQL relat
 ## Install
 
 ```bash
-core install db --mariadb
+corex install db --mariadb
 ```
 
 ## Uninstall
 
 ```bash
-core uninstall db --mariadb
+corex uninstall db --mariadb
 ```
 
 ## Update
 
 ```bash
-core update db --mariadb
+corex update db --mariadb
 ```
 
 ## Notes

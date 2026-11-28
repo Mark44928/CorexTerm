@@ -20,19 +20,19 @@ Ncurses utilities provide terminal manipulation tools including tput, clear, res
 ## Install
 
 ```bash
-core install dev --ncurses
+corex install dev --ncurses
 ```
 
 ## Uninstall
 
 ```bash
-core uninstall dev --ncurses
+corex uninstall dev --ncurses
 ```
 
 ## Update
 
 ```bash
-core update dev --ncurses
+corex update dev --ncurses
 ```
 
 ## Notes

@@ -19,19 +19,19 @@ Adds two extra keyboard rows to the Termux terminal with useful keys for coding:
 ## Install
 
 ```bash
-core install ui --extra-keys
+corex install ui --extra-keys
 ```
 
 ## Uninstall
 
 ```bash
-core uninstall ui --extra-keys
+corex uninstall ui --extra-keys
 ```
 
 ## Update
 
 ```bash
-core update ui --extra-keys
+corex update ui --extra-keys
 ```
 
 ## Notes

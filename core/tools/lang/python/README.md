@@ -20,19 +20,19 @@ Python is a high-level, interpreted programming language known for its readabili
 ## Install
 
 ```bash
-core install lang --python
+corex install lang --python
 ```
 
 ## Uninstall
 
 ```bash
-core uninstall lang --python
+corex uninstall lang --python
 ```
 
 ## Update
 
 ```bash
-core update lang --python
+corex update lang --python
 ```
 
 ## Notes

@@ -20,19 +20,19 @@ PRoot is a user-space implementation of chroot, mount --bind, and binfmt_misc. I
 ## Install
 
 ```bash
-core install dev --proot
+corex install dev --proot
 ```
 
 ## Uninstall
 
 ```bash
-core uninstall dev --proot
+corex uninstall dev --proot
 ```
 
 ## Update
 
 ```bash
-core update dev --proot
+corex update dev --proot
 ```
 
 ## Notes

@@ -9,8 +9,8 @@ install_main() {
     echo
     box "Core Install"
     echo
-    log_info "Usage: core install <target>"
-    log_info "Usage: core install <target> --tool1 --tool2"
+    log_info "Usage: corex install <target>"
+    log_info "Usage: corex install <target> --tool1 --tool2"
     echo
     log_info "Available targets:"
     echo
@@ -27,10 +27,10 @@ install_main() {
     echo
     log_info "Install specific tools with flags:"
     echo
-    list_item "core install ai --qwen-code --ollama"
-    list_item "core install db --postgresql --sqlite"
-    list_item "core install dev --gh --fzf --jq"
-    list_item "Run ${D_CYAN}core list <target>${D_NC} to see all available tools"
+    list_item "corex install ai --qwen-code --ollama"
+    list_item "corex install db --postgresql --sqlite"
+    list_item "corex install dev --gh --fzf --jq"
+    list_item "Run ${D_CYAN}corex list <target>${D_NC} to see all available tools"
     echo
     return
   fi
@@ -52,7 +52,7 @@ install_main() {
   # If no module target specified, show error
   if [[ -z "$module_target" ]]; then
     log_error "No target specified"
-    echo "Run 'core install' to see available targets"
+    echo "Run 'corex install' to see available targets"
     return 1
   fi
 
@@ -112,7 +112,7 @@ _install_full_module() {
     ;;
   *)
     log_warn "Unknown install target: $target"
-    echo "Run 'core install' to see available targets"
+    echo "Run 'corex install' to see available targets"
     ;;
   esac
 }
@@ -744,7 +744,7 @@ _install_specific_tools() {
     ;;
   *)
     log_warn "Unknown install target: $module"
-    echo "Run 'core install' to see available targets"
+    echo "Run 'corex install' to see available targets"
     ;;
   esac
 }

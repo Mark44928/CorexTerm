@@ -20,19 +20,19 @@ Tree is a recursive directory listing command that produces a depth-indented lis
 ## Install
 
 ```bash
-core install dev --tree
+corex install dev --tree
 ```
 
 ## Uninstall
 
 ```bash
-core uninstall dev --tree
+corex uninstall dev --tree
 ```
 
 ## Update
 
 ```bash
-core update dev --tree
+corex update dev --tree
 ```
 
 ## Notes

@@ -20,19 +20,19 @@ curl is a command-line tool and library for transferring data with URLs. It supp
 ## Install
 
 ```bash
-core install dev --curl
+corex install dev --curl
 ```
 
 ## Uninstall
 
 ```bash
-core uninstall dev --curl
+corex uninstall dev --curl
 ```
 
 ## Update
 
 ```bash
-core update dev --curl
+corex update dev --curl
 ```
 
 ## Notes

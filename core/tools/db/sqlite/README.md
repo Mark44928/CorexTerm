@@ -20,19 +20,19 @@ SQLite is a C-language library that implements a small, fast, self-contained, hi
 ## Install
 
 ```bash
-core install db --sqlite
+corex install db --sqlite
 ```
 
 ## Uninstall
 
 ```bash
-core uninstall db --sqlite
+corex uninstall db --sqlite
 ```
 
 ## Update
 
 ```bash
-core update db --sqlite
+corex update db --sqlite
 ```
 
 ## Notes

@@ -20,19 +20,19 @@ Perl is a highly capable, feature-rich programming language with over 30 years o
 ## Install
 
 ```bash
-core install lang --perl
+corex install lang --perl
 ```
 
 ## Uninstall
 
 ```bash
-core uninstall lang --perl
+corex uninstall lang --perl
 ```
 
 ## Update
 
 ```bash
-core update lang --perl
+corex update lang --perl
 ```
 
 ## Notes

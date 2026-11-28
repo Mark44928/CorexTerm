@@ -20,19 +20,19 @@ TypeScript adds optional static typing, classes, and modules to JavaScript, enab
 ## Install
 
 ```bash
-core install npm --typescript
+corex install npm --typescript
 ```
 
 ## Uninstall
 
 ```bash
-core uninstall npm --typescript
+corex uninstall npm --typescript
 ```
 
 ## Update
 
 ```bash
-core update npm --typescript
+corex update npm --typescript
 ```
 
 ## Notes

@@ -49,7 +49,7 @@ open_help() {
 	echo
 	box "Core Open"
 	echo
-	log_info "Usage: core open <target>"
+	log_info "Usage: corex open <target>"
 	echo
 	log_info "Open official documentation in browser"
 	echo

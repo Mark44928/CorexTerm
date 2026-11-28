@@ -28,19 +28,19 @@ Key features:
 ## Install
 
 ```bash
-core install ai --openspec
+corex install ai --openspec
 ```
 
 ## Uninstall
 
 ```bash
-core uninstall ai --openspec
+corex uninstall ai --openspec
 ```
 
 ## Update
 
 ```bash
-core update ai --openspec
+corex update ai --openspec
 ```
 
 ## Usage

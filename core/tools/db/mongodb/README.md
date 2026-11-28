@@ -20,19 +20,19 @@ MongoDB is a source-available, cross-platform, document-oriented database progra
 ## Install
 
 ```bash
-core install db --mongodb
+corex install db --mongodb
 ```
 
 ## Uninstall
 
 ```bash
-core uninstall db --mongodb
+corex uninstall db --mongodb
 ```
 
 ## Update
 
 ```bash
-core update db --mongodb
+corex update db --mongodb
 ```
 
 ## Notes

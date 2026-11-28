@@ -22,19 +22,19 @@ Gemini CLI is Google's official command-line interface for interacting with the 
 ## Install
 
 ```bash
-core install ai --gemini-cli
+corex install ai --gemini-cli
 ```
 
 ## Uninstall
 
 ```bash
-core uninstall ai --gemini-cli
+corex uninstall ai --gemini-cli
 ```
 
 ## Update
 
 ```bash
-core update ai --gemini-cli
+corex update ai --gemini-cli
 ```
 
 ## Notes

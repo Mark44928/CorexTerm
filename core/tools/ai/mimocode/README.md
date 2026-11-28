@@ -20,19 +20,19 @@ MiMo Code is Xiaomi's AI coding agent — fast, local, and open-source. It provi
 ## Install
 
 ```bash
-core install ai --mimocode
+corex install ai --mimocode
 ```
 
 ## Uninstall
 
 ```bash
-core uninstall ai --mimocode
+corex uninstall ai --mimocode
 ```
 
 ## Update
 
 ```bash
-core update ai --mimocode
+corex update ai --mimocode
 ```
 
 ## Notes

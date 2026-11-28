@@ -15,7 +15,7 @@ The official Hugging Face Hub CLI — download, upload, and manage models, datas
 ## Install via core
 
 ```bash
-core install ai --hugging-face
+corex install ai --hugging-face
 ```
 
 Under the hood this runs the official installer:
@@ -115,8 +115,8 @@ hf update
 ## Uninstall / Update
 
 ```bash
-core uninstall ai --hugging-face
-core update ai --hugging-face
+corex uninstall ai --hugging-face
+corex update ai --hugging-face
 ```
 
 Uninstalling asks whether to also remove the cache/config directories. Updating re-runs the official installer, which always upgrades to the latest version.

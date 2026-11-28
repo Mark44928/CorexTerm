@@ -20,19 +20,19 @@ Cloudflared creates secure tunnels from your local server to Cloudflare's edge n
 ## Install
 
 ```bash
-core install dev --cloudflared
+corex install dev --cloudflared
 ```
 
 ## Uninstall
 
 ```bash
-core uninstall dev --cloudflared
+corex uninstall dev --cloudflared
 ```
 
 ## Update
 
 ```bash
-core update dev --cloudflared
+corex update dev --cloudflared
 ```
 
 ## Notes

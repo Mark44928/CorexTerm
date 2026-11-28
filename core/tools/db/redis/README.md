@@ -20,19 +20,19 @@ Redis is an open-source (BSD-licensed), in-memory data structure store, used as 
 ## Install
 
 ```bash
-core install db --redis
+corex install db --redis
 ```
 
 ## Uninstall
 
 ```bash
-core uninstall db --redis
+corex uninstall db --redis
 ```
 
 ## Update
 
 ```bash
-core update db --redis
+corex update db --redis
 ```
 
 ## Notes

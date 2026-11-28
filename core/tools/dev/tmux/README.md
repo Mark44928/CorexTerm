@@ -20,19 +20,19 @@ Tmux is a terminal multiplexer that allows you to run multiple terminal sessions
 ## Install
 
 ```bash
-core install dev --tmux
+corex install dev --tmux
 ```
 
 ## Uninstall
 
 ```bash
-core uninstall dev --tmux
+corex uninstall dev --tmux
 ```
 
 ## Update
 
 ```bash
-core update dev --tmux
+corex update dev --tmux
 ```
 
 ## Notes

@@ -20,19 +20,19 @@ npm-check-updates (ncu) upgrades your package.json dependencies to the latest ve
 ## Install
 
 ```bash
-core install npm --ncu
+corex install npm --ncu
 ```
 
 ## Uninstall
 
 ```bash
-core uninstall npm --ncu
+corex uninstall npm --ncu
 ```
 
 ## Update
 
 ```bash
-core update npm --ncu
+corex update npm --ncu
 ```
 
 ## Notes

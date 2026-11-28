@@ -20,19 +20,19 @@ Prettier is an opinionated code formatter that supports many languages including
 ## Install
 
 ```bash
-core install npm --prettier
+corex install npm --prettier
 ```
 
 ## Uninstall
 
 ```bash
-core uninstall npm --prettier
+corex uninstall npm --prettier
 ```
 
 ## Update
 
 ```bash
-core update npm --prettier
+corex update npm --prettier
 ```
 
 ## Notes

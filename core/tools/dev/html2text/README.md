@@ -20,19 +20,19 @@ HTML2Text is a command-line tool that converts HTML documents into plain text. I
 ## Install
 
 ```bash
-core install dev --html2text
+corex install dev --html2text
 ```
 
 ## Uninstall
 
 ```bash
-core uninstall dev --html2text
+corex uninstall dev --html2text
 ```
 
 ## Update
 
 ```bash
-core update dev --html2text
+corex update dev --html2text
 ```
 
 ## Notes

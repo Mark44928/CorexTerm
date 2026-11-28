@@ -28,19 +28,19 @@ Key features:
 ## Install
 
 ```bash
-core install ai --ctx7
+corex install ai --ctx7
 ```
 
 ## Uninstall
 
 ```bash
-core uninstall ai --ctx7
+corex uninstall ai --ctx7
 ```
 
 ## Update
 
 ```bash
-core update ai --ctx7
+corex update ai --ctx7
 ```
 
 ## Usage

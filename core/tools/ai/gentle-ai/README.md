@@ -19,19 +19,19 @@ Gentle-AI is an ecosystem configurator for AI coding agents. It provides persist
 ## Install
 
 ```bash
-core install ai --gentle-ai
+corex install ai --gentle-ai
 ```
 
 ## Uninstall
 
 ```bash
-core uninstall ai --gentle-ai
+corex uninstall ai --gentle-ai
 ```
 
 ## Update
 
 ```bash
-core update ai --gentle-ai
+corex update ai --gentle-ai
 ```
 
 ## Notes

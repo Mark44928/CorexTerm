@@ -20,19 +20,19 @@ NestJS is a framework for building efficient, scalable Node.js server-side appli
 ## Install
 
 ```bash
-core install npm --nestjs
+corex install npm --nestjs
 ```
 
 ## Uninstall
 
 ```bash
-core uninstall npm --nestjs
+corex uninstall npm --nestjs
 ```
 
 ## Update
 
 ```bash
-core update npm --nestjs
+corex update npm --nestjs
 ```
 
 ## Notes

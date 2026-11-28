@@ -20,19 +20,19 @@ PHP is a popular general-purpose scripting language that is especially suited to
 ## Install
 
 ```bash
-core install lang --php
+corex install lang --php
 ```
 
 ## Uninstall
 
 ```bash
-core uninstall lang --php
+corex uninstall lang --php
 ```
 
 ## Update
 
 ```bash
-core update lang --php
+corex update lang --php
 ```
 
 ## Notes

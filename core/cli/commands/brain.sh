@@ -152,7 +152,7 @@ _brain_editor() {
 
 	if ! command -v nvim &>/dev/null; then
 		log_error "Neovim not found"
-		list_item "Install it: ${D_CYAN}core install editor${D_NC}"
+		list_item "Install it: ${D_CYAN}corex install editor${D_NC}"
 		return 1
 	fi
 
@@ -249,7 +249,7 @@ brain_init() {
 	if ! $gh_ok; then
 		mkdir -p "$BRAIN_DIR"
 		log_success "Local brain created: ${D_CYAN}$BRAIN_DIR${D_NC}"
-		list_item "Install gh for GitHub sync: ${D_CYAN}core install dev${D_NC}"
+		list_item "Install gh for GitHub sync: ${D_CYAN}corex install dev${D_NC}"
 		separator
 		return 0
 	fi
@@ -1243,7 +1243,7 @@ brain_edit() {
 
 	if [[ -z "$editor" ]]; then
 		log_error "No editor found"
-		list_item "Install one: ${D_CYAN}core install editor${D_NC}"
+		list_item "Install one: ${D_CYAN}corex install editor${D_NC}"
 		return 1
 	fi
 

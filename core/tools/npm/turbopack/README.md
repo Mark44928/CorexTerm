@@ -5,7 +5,7 @@ Run Next.js with Turbopack on Termux (Android aarch64).
 ## Install
 
 ```bash
-core install npm --turbopack
+corex install npm --turbopack
 ```
 
 Installs:
@@ -43,5 +43,5 @@ common dependencies, and sets up a modular folder structure.
 ## Uninstall
 
 ```bash
-core uninstall npm --turbopack
+corex uninstall npm --turbopack
 ```

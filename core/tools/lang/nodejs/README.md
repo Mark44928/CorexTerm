@@ -20,19 +20,19 @@ Node.js is an open-source, cross-platform JavaScript runtime environment that ex
 ## Install
 
 ```bash
-core install lang --nodejs
+corex install lang --nodejs
 ```
 
 ## Uninstall
 
 ```bash
-core uninstall lang --nodejs
+corex uninstall lang --nodejs
 ```
 
 ## Update
 
 ```bash
-core update lang --nodejs
+corex update lang --nodejs
 ```
 
 ## Notes

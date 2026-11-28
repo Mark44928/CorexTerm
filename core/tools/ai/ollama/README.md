@@ -20,19 +20,19 @@ Ollama allows you to run open-source LLMs locally on Termux. It supports a wide 
 ## Install
 
 ```bash
-core install ai --ollama
+corex install ai --ollama
 ```
 
 ## Uninstall
 
 ```bash
-core uninstall ai --ollama
+corex uninstall ai --ollama
 ```
 
 ## Update
 
 ```bash
-core update ai --ollama
+corex update ai --ollama
 ```
 
 ## Notes

@@ -20,19 +20,19 @@ Make is a build automation tool that automatically determines which pieces of a 
 ## Install
 
 ```bash
-core install dev --make
+corex install dev --make
 ```
 
 ## Uninstall
 
 ```bash
-core uninstall dev --make
+corex uninstall dev --make
 ```
 
 ## Update
 
 ```bash
-core update dev --make
+corex update dev --make
 ```
 
 ## Notes

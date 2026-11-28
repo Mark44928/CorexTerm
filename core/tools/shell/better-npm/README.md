@@ -20,19 +20,19 @@ Zsh-better-npm-completion provides enhanced tab completion for npm commands. It 
 ## Install
 
 ```bash
-core install shell --better-npm
+corex install shell --better-npm
 ```
 
 ## Uninstall
 
 ```bash
-core uninstall shell --better-npm
+corex uninstall shell --better-npm
 ```
 
 ## Update
 
 ```bash
-core update shell --better-npm
+corex update shell --better-npm
 ```
 
 ## Notes

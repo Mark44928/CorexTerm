@@ -21,19 +21,19 @@ NvChad is a modern Neovim configuration that provides a complete IDE-like experi
 ## Install
 
 ```bash
-core install editor --nvchad
+corex install editor --nvchad
 ```
 
 ## Uninstall
 
 ```bash
-core uninstall editor --nvchad
+corex uninstall editor --nvchad
 ```
 
 ## Update
 
 ```bash
-core update editor --nvchad
+corex update editor --nvchad
 ```
 
 ## Notes

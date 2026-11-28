@@ -22,7 +22,7 @@ KeelCode is a hosted coding agent for your terminal. It can inspect a project, e
 ## Install
 
 ```bash
-core install ai --keelcode
+corex install ai --keelcode
 ```
 
 You will be prompted to choose:
@@ -34,13 +34,13 @@ You will be prompted to choose:
 ## Uninstall
 
 ```bash
-core uninstall ai --keelcode
+corex uninstall ai --keelcode
 ```
 
 ## Update
 
 ```bash
-core update ai --keelcode
+corex update ai --keelcode
 ```
 
 ## Usage

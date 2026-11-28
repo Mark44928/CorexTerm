@@ -19,19 +19,19 @@ Configures the Termux terminal cursor color to a custom value (default: green #0
 ## Install
 
 ```bash
-core install ui --cursor
+corex install ui --cursor
 ```
 
 ## Uninstall
 
 ```bash
-core uninstall ui --cursor
+corex uninstall ui --cursor
 ```
 
 ## Update
 
 ```bash
-core update ui --cursor
+corex update ui --cursor
 ```
 
 ## Notes

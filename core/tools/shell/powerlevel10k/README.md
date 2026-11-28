@@ -20,19 +20,19 @@ Powerlevel10k is a fast and feature-rich ZSH theme that provides a highly custom
 ## Install
 
 ```bash
-core install shell --powerlevel10k
+corex install shell --powerlevel10k
 ```
 
 ## Uninstall
 
 ```bash
-core uninstall shell --powerlevel10k
+corex uninstall shell --powerlevel10k
 ```
 
 ## Update
 
 ```bash
-core update shell --powerlevel10k
+corex update shell --powerlevel10k
 ```
 
 ## Notes

@@ -20,19 +20,19 @@ Meslo Nerd Font is a patched version of Meslo LG that includes Nerd Font icons a
 ## Install
 
 ```bash
-core install ui --font
+corex install ui --font
 ```
 
 ## Uninstall
 
 ```bash
-core uninstall ui --font
+corex uninstall ui --font
 ```
 
 ## Update
 
 ```bash
-core update ui --font
+corex update ui --font
 ```
 
 ## Notes

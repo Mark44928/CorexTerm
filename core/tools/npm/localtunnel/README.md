@@ -20,19 +20,19 @@ Localtunnel exposes your local development server to the internet with a public 
 ## Install
 
 ```bash
-core install npm --localtunnel
+corex install npm --localtunnel
 ```
 
 ## Uninstall
 
 ```bash
-core uninstall npm --localtunnel
+corex uninstall npm --localtunnel
 ```
 
 ## Update
 
 ```bash
-core update npm --localtunnel
+corex update npm --localtunnel
 ```
 
 ## Notes

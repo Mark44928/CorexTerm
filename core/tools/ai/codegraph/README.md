@@ -20,19 +20,19 @@ CodeGraph analyzes your codebase structure and dependencies to improve navigatio
 ## Install
 
 ```bash
-core install ai --codegraph
+corex install ai --codegraph
 ```
 
 ## Uninstall
 
 ```bash
-core uninstall ai --codegraph
+corex uninstall ai --codegraph
 ```
 
 ## Update
 
 ```bash
-core update ai --codegraph
+corex update ai --codegraph
 ```
 
 ## Notes

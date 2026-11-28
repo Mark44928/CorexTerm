@@ -20,19 +20,19 @@ OpenSSH provides both SSH client (`ssh`) and server (`sshd`) for encrypted remot
 ## Install
 
 ```bash
-core install dev --openssh
+corex install dev --openssh
 ```
 
 ## Uninstall
 
 ```bash
-core uninstall dev --openssh
+corex uninstall dev --openssh
 ```
 
 ## Update
 
 ```bash
-core update dev --openssh
+corex update dev --openssh
 ```
 
 ## Notes

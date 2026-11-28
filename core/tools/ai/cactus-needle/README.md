@@ -84,7 +84,7 @@ The fine-tuning data format is JSONL: `{"query": ..., "tools": [...], "answers":
 Cactus Needle is Python/JAX-based, and its core native dependencies — `jaxlib`, `scipy`, `sentencepiece` — publish only glibc (manylinux) wheels. Termux's native Android (bionic) Python rejects manylinux wheels, so a plain native Termux install is impossible (`No matching distribution found for jaxlib`). This installer adapts the **runtime libraries**, not the tool: it installs the official glibc wheels into a glibc-resident Python instead of trying to compile anything.
 
 ```bash
-core install ai --cactus-needle
+corex install ai --cactus-needle
 ```
 
 You will be prompted to choose:
@@ -109,8 +109,8 @@ You will be prompted to choose:
 ## Uninstall / Update
 
 ```bash
-core uninstall ai --cactus-needle
-core update ai --cactus-needle
+corex uninstall ai --cactus-needle
+corex update ai --cactus-needle
 ```
 
 ## Notes

@@ -77,7 +77,7 @@ core_help() {
   separator_section "Help"
   echo
   list_item "Run ${D_CYAN}corex <command>${D_NC} for command-specific help"
-  list_item "Example: ${D_CYAN}core pg${D_NC}, ${D_CYAN}core init${D_NC}"
+  list_item "Example: ${D_CYAN}corex pg${D_NC}, ${D_CYAN}core init${D_NC}"
   list_item "Docs: ${D_CYAN}corex open${D_NC} — ${D_BLUE}devcorex-web.vercel.app/"
   echo
 }

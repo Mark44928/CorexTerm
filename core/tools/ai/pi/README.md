@@ -22,19 +22,19 @@ Pi is a minimal terminal coding harness. Adapt Pi to your workflows, not the oth
 ## Install
 
 ```bash
-core install ai --pi
+corex install ai --pi
 ```
 
 ## Uninstall
 
 ```bash
-core uninstall ai --pi
+corex uninstall ai --pi
 ```
 
 ## Update
 
 ```bash
-core update ai --pi
+corex update ai --pi
 ```
 
 ## Notes

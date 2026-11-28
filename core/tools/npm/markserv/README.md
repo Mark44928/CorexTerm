@@ -20,19 +20,19 @@ Markserv is a live-preview server for Markdown files. It renders Markdown as HTM
 ## Install
 
 ```bash
-core install npm --markserv
+corex install npm --markserv
 ```
 
 ## Uninstall
 
 ```bash
-core uninstall npm --markserv
+corex uninstall npm --markserv
 ```
 
 ## Update
 
 ```bash
-core update npm --markserv
+corex update npm --markserv
 ```
 
 ## Notes
