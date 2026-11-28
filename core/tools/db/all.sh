@@ -8,7 +8,6 @@ DB_TOOLS=(
 	"postgresql"
 	"mariadb"
 	"sqlite"
-	"mongodb"
 	"redis"
 	"pgcli"
 	"mycli"

@@ -25,7 +25,6 @@ TOOLS_PACKAGES=(
 	"shfmt"
 	"make"
 	"udocker"
-	"superfile"
 	"ripgrep"
 	"fd"
 	"htop"
@@ -59,13 +58,11 @@ TOOLS_PACKAGES=(
 	"dnsutils"
 	"traceroute"
 	"whois"
-	"ncat"
 	"socat"
 	"gping"
 	"httpie"
 	"choose"
 	"bmon"
-	"dog"
 )
 
 source "$(dirname "$BASH_SOURCE")/gh/install.sh"
