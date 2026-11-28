@@ -296,6 +296,10 @@ uninstall_all_ai_tools() {
       uninstall_opencode
       case $? in 0) ((uninstalled_count++));; 1) ((failed_count++));; esac
       ;;
+    muse-code)
+      uninstall_muse_code
+      case $? in 0) ((uninstalled_count++));; 1) ((failed_count++));; esac
+      ;;
     qoder)
       uninstall_qoder
       case $? in 0) ((uninstalled_count++));; 1) ((failed_count++));; esac

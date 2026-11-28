@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CorexTerm — modular dev environment for Termux + Linux</title>
+<meta name="description" content="CorexTerm — a CoreTermux fork with the Mark44928 fleet, Muse Code (proot-patched), and a modular core CLI for Termux + Linux.">
+<meta name="theme-color" content="#0C1F17">
+<link rel="canonical" href="https://mark44928.github.io/CorexTerm/">
+<meta property="og:title" content="CorexTerm — dev environment for Termux + Linux">
+<meta property="og:description" content="CoreTermux fork with the Mark44928 fleet, Muse Code, and a modular core CLI.">
+<meta property="og:url" content="https://mark44928.github.io/CorexTerm/">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: ui-monospace, "Cascadia Code", "JetBrains Mono", monospace;
+    background: #0C1F17;
+    background-image: radial-gradient(circle at 50% 20%, #122A1F, #0C1F17 60%);
+    color: #C9E4CE;
+    min-height: 100vh;
+    padding: 2rem 1rem;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; }
+  .card {
+    background: #0E1B2E;
+    border: 2px solid #7BD88F;
+    border-radius: 1.2rem;
+    padding: 2rem;
+    margin-bottom: 1.4rem;
+    box-shadow: 0 0 40px rgba(123,216,143,0.12);
+  }
+  h1 { color: #7BD88F; font-size: clamp(1.8rem, 6vw, 2.6rem); letter-spacing: 0.08em; }
+  .tag { color: #63C9A8; margin: 0.4rem 0 1.2rem; }
+  h2 { color: #7BD88F; font-size: 1.1rem; margin: 1.2rem 0 0.6rem; }
+  pre {
+    background: #0C1F17; border: 1px solid #1b3a2a; border-radius: 0.8rem;
+    padding: 1rem; overflow-x: auto; font-size: 0.85rem; margin: 0.6rem 0;
+  }
+  .feat div { background: #0C1F17; border: 1px solid #1b3a2a; border-radius: 0.8rem; padding: 0.8rem; margin: 0.5rem 0; }
+  .feat b { color: #7BD88F; }
+  a { color: #7BD88F; }
+  footer { text-align: center; color: #558b2f; font-size: 0.8rem; margin-top: 1.4rem; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="card">
+    <h1>CorexTerm</h1>
+    <p class="tag">A modular dev environment for Termux + Linux — CoreTermux fork with the Mark44928 fleet.</p>
+    <a href="https://github.com/Mark44928/CorexTerm">Source →</a>
+  </div>
+
+  <div class="card">
+    <h2>Fork additions</h2>
+    <div class="feat">
+      <div><b>core fleet</b> — catalogue of the 19-repo Mark44928 family</div>
+      <div><b>core install mark</b> — clone the whole fleet into ~/Mark44928</div>
+      <div><b>core install ai --muse-code</b> — Meta's Muse Code, proot-patched for Android (SIGSYS fix), dynamic latest .deb</div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>Quick start</h2>
+<pre>core install mark           # clone the 19-repo fleet
+core fleet                  # see the catalogue
+core install ai --muse-code # Muse Code (proot patch)</pre>
+  </div>
+
+  <footer>CorexTerm · MIT · Termux + Linux · upstream: DevCoreXOfficial/core-termux</footer>
+</div>
+</body>
+</html>

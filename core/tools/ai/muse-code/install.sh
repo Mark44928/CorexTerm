@@ -2,16 +2,23 @@
 
 import "@/utils/log"
 import "@/utils/version"
+import "@/utils/uninstall"
 
 LOG_FILE="$CORE_CACHE/install_ai.log"
 
 # Muse Code (Meta) — the upstream musl binary hits SIGSYS on Android (seccomp
 # blocks openat2). The patch: install the proot-wrapped Termux .deb from
 # Twilight0/muse-code, which runs the real binary under proot syscall emulation.
+# The .deb URL is resolved dynamically from the latest GitHub release.
 
 _muse_code_dependencies() {
 	command -v proot &>/dev/null && return 0
 	yes | pkg install proot ca-certificates &>>"$LOG_FILE"
+}
+
+_muse_code_latest_deb_url() {
+	wget -qO- "https://api.github.com/repos/Twilight0/muse-code/releases/latest" 2>>"$LOG_FILE" \
+		| grep -oE 'https://[^"]*termux[^"]*\.deb' | head -1
 }
 
 _install_muse_code() {
@@ -21,18 +28,30 @@ _install_muse_code() {
 _install_muse_code_impl() {
 	_muse_code_dependencies || return 1
 
-	local deb="muse-code_1.4.14.r7309.1-1_termux_aarch64.deb"
-	local url="https://github.com/Twilight0/muse-code/releases/latest/download/$deb"
+	local url
+	url="$(_muse_code_latest_deb_url)"
+	if [ -z "$url" ]; then
+		log_error "Could not resolve the latest Muse Code .deb"
+		return 1
+	fi
 
-	if ! wget -q -O "$TMPDIR/$deb" "$url" &>>"$LOG_FILE"; then
+	local deb="$TMPDIR/muse-code.deb"
+	if ! wget -q -O "$deb" "$url" &>>"$LOG_FILE"; then
 		log_error "Failed to download Muse Code .deb"
 		return 1
 	fi
 
-	if ! apt install -y "$TMPDIR/$deb" &>>"$LOG_FILE"; then
+	if ! apt install -y "$deb" &>>"$LOG_FILE"; then
 		log_error "Failed to install Muse Code .deb"
 		return 1
 	fi
 
 	command -v muse &>/dev/null || command -v muse-code &>/dev/null
+}
+
+uninstall_muse_code() {
+	if command -v muse &>/dev/null || command -v muse-code &>/dev/null; then
+		yes | apt remove muse-code &>>"$LOG_FILE" || true
+	fi
+	return 0
 }
