@@ -1,4 +1,4 @@
-# Core-Termux — Modular Dev Environment
+# CorexTerm — Modular Dev Environment
 
 > **CorexTerm fork additions (Mark44928):**
 > - `corex fleet` — catalogue of the 19-repo Mark44928 family (games, calculators, tools, themes)
@@ -8,7 +8,7 @@
 > Upstream: [DevCoreXOfficial/core-termux](https://github.com/DevCoreXOfficial/core-termux)
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/DevCoreXOfficial/core-termux/main/assets/images/logo.svg" alt="Core-Termux Logo" width="600">
+  <img src="https://raw.githubusercontent.com/DevCoreXOfficial/core-termux/main/assets/images/logo.svg" alt="CorexTerm Logo" width="600">
 </p>
 
 <p align="center">
@@ -50,7 +50,7 @@
 
 <br>
 
-**CORE-TERMUX** is a _modular dev environment_ that turns Termux into a complete development workstation. Through a single corex CLI, it provides a modular system that covers the full developer stack: programming languages, databases, AI agents, code editors, shell configuration, and automation — all manageable with simple, consistent commands like `corex install`, `corex update`, and `corex uninstall`.
+**COREXTERM** is a _modular dev environment_ that turns Termux into a complete development workstation. Through a single corex CLI, it provides a modular system that covers the full developer stack: programming languages, databases, AI agents, code editors, shell configuration, and automation — all manageable with simple, consistent commands like `corex install`, `corex update`, and `corex uninstall`.
 
 > [!IMPORTANT]
 > This project is designed exclusively for **Termux on Android** and is not supported on other platforms.
@@ -165,7 +165,7 @@ corex install ai --opencode --ollama  # Install only OpenCode and Ollama
 
 ### `corex --version`
 
-Display the installed version of Core-Termux.
+Display the installed version of CorexTerm.
 
 ```bash
 corex --version
@@ -498,7 +498,7 @@ In addition to all [Common Modules](#common-modules), `corex update` also suppor
 
 | Target | Description |
 |--------|-------------|
-| `corex` | Core-Termux framework only |
+| `corex` | CorexTerm framework only |
 
 **Update entire module:**
 
@@ -574,7 +574,7 @@ All [Common Modules](#common-modules) are valid targets, plus:
 
 | Target | Description |
 |--------|-------------|
-| `corex` | Core-Termux documentation |
+| `corex` | CorexTerm documentation |
 | `devcorex` | DevCoreX official website |
 
 ---
@@ -998,7 +998,7 @@ table_end
 
 ## Banner Tips
 
-Every time you open a new Termux session (or run the banner), Core-Termux shows a random tip to help you discover features you might not know about. Tips cover all modules: installing tools, using `corex brain`, managing databases, voice commands, project initialization, and more.
+Every time you open a new Termux session (or run the banner), CorexTerm shows a random tip to help you discover features you might not know about. Tips cover all modules: installing tools, using `corex brain`, managing databases, voice commands, project initialization, and more.
 
 The tip system:
 - Picks a random tip from a pool of 65+ tips on each session
