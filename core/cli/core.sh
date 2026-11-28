@@ -71,6 +71,7 @@ core_help() {
   printf "    ${D_GREEN}%-10s${D_NC} %s\n" "shell" "ZSH + Oh My Zsh + 10 plugins"
   printf "    ${D_GREEN}%-10s${D_NC} %s\n" "ui" "Font, Cursor, Extra-keys, Banner"
   printf "    ${D_GREEN}%-10s${D_NC} %s\n" "auto" "Automation Tools (n8n)"
+  printf "    ${D_GREEN}%-10s${D_NC} %s\n" "mark" "Mark44928's 19-repo fleet (clone)"
 
   echo
   separator_section "Help"

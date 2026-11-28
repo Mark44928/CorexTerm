@@ -106,6 +106,10 @@ _install_full_module() {
     import "@/modules/auto"
     install_auto
     ;;
+  mark)
+    import "@/modules/mark"
+    install_mark
+    ;;
   *)
     log_warn "Unknown install target: $target"
     echo "Run 'core install' to see available targets"
