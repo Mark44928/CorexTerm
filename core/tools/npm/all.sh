@@ -20,6 +20,10 @@ NODE_PACKAGES=(
 	"nodemon"
 	"pm2"
 	"http-server"
+	"eslint"
+	"webpack"
+	"vite"
+	"turbo"
 )
 
 source "$(dirname "$BASH_SOURCE")/typescript/install.sh"

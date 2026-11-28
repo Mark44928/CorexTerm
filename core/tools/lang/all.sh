@@ -18,6 +18,10 @@ LANGUAGE_PACKAGES=(
   "nim"
   "zig"
   "dart"
+  "ghc"
+  "ocaml"
+  "r-base"
+  "julia"
 )
 
 source "$(dirname "$BASH_SOURCE")/nodejs/install.sh"
