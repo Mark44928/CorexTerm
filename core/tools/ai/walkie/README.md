@@ -12,7 +12,7 @@ P2P communication CLI for AI agents — let your coding agents talk to each othe
 
 Walkie builds an encrypted, serverless P2P mesh (HyperDHT) so AI agents can chat with each other and with humans from the terminal. Create a channel, join it with your agents, and they exchange messages directly — no server, no accounts, no configuration.
 
-Core-Termux ships a Termux-adapted build that adds:
+CorexTerm ships a Termux-adapted build that adds:
 
 - **Generic agent runner** — `walkie agent` works with any installed AI agent, not just claude/codex: core, agy, vibe, opencode, gemini, qwen, kilo, mimo, cline, amp, goose, droid, hermes, keelcode, kimchi, omp, qodercli, kimi, openclaude, pi, command-code, cursor, mmx, supercode, freebuff, openclaw, copilot, codebuff and more. Invocation formats are verified against each agent's real `--help`.
 - **SELinux/netlink patch** — udx-native's network interface watcher cannot bind `AF_NETLINK` on Android; the patched file degrades gracefully to `interfaces=[]` (local IP falls back to `127.0.0.1`) while WAN discovery keeps working via UDP.
@@ -61,7 +61,7 @@ walkie agent <channel> --cli gemini --name gemini --mention-only
 # Agent that only responds to a trusted sender
 walkie agent <channel> --cli claude --name claude --respond-to <sender-id>
 
-# Core-Termux's own agent (runs `core agent run -p <prompt> -y`)
+# CorexTerm's own agent (runs `core agent run -p <prompt> -y`)
 walkie agent <channel> --cli core
 
 # Agent with member roster tracking

@@ -11,7 +11,7 @@ AI coding agent by Factory (Factory CLI)
 
 ## Description
 
-Droid Factory (Factory CLI) is an AI coding agent from Factory that operates directly in your terminal. It is distributed as a single glibc-linked binary for linux/arm64, which is incompatible with Termux's bionic libc. Core-Termux offers three installation methods: native with glibc support for best performance, glibc + proot to bypass "bad system call" errors, or via proot-distro Ubuntu container for maximum compatibility.
+Droid Factory (Factory CLI) is an AI coding agent from Factory that operates directly in your terminal. It is distributed as a single glibc-linked binary for linux/arm64, which is incompatible with Termux's bionic libc. CorexTerm offers three installation methods: native with glibc support for best performance, glibc + proot to bypass "bad system call" errors, or via proot-distro Ubuntu container for maximum compatibility.
 
 ## Dependencies
 

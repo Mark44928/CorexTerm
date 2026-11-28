@@ -1,6 +1,6 @@
 # Banner Configuration for Termux
 
-Customize Termux with Core-Termux Banner
+Customize Termux with CorexTerm Banner
 
 **Package:** core-termux (banner config)  
 **Author:** DevCoreX  
@@ -10,7 +10,7 @@ Customize Termux with Core-Termux Banner
 
 ## Description
 
-Configure a custom banner for Termux using Core-Termux. This package allows you to set a personalized welcome message that appears when you start Termux, enhancing your terminal experience.
+Configure a custom banner for Termux using CorexTerm. This package allows you to set a personalized welcome message that appears when you start Termux, enhancing your terminal experience.
 
 ## Dependencies
 

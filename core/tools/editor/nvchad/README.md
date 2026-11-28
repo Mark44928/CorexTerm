@@ -11,7 +11,7 @@ Modern Neovim configuration with preconfigured plugins
 
 ## Description
 
-NvChad is a modern Neovim configuration that provides a complete IDE-like experience out of the box. The Core-Termux version includes GitHub Copilot, CodeCompanion AI, preconfigured LSP support, syntax highlighting, file explorer, and much more.
+NvChad is a modern Neovim configuration that provides a complete IDE-like experience out of the box. The CorexTerm version includes GitHub Copilot, CodeCompanion AI, preconfigured LSP support, syntax highlighting, file explorer, and much more.
 
 ## Dependencies
 

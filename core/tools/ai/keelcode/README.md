@@ -11,7 +11,7 @@ The hosted coding agent for your terminal — inspect a project, edit files, run
 
 ## Description
 
-KeelCode is a hosted coding agent for your terminal. It can inspect a project, edit files, run commands, search the web, use MCP servers, and verify its work. It is distributed via npm as a small launcher plus platform-suffixed native binaries (`@keelcode-ai/keelcode`), and since the native packages only target linux/darwin/win32 there is no Android variant — Core-Termux downloads the `linux-arm64` native binary straight from the npm registry instead of using `bun i -g`.
+KeelCode is a hosted coding agent for your terminal. It can inspect a project, edit files, run commands, search the web, use MCP servers, and verify its work. It is distributed via npm as a small launcher plus platform-suffixed native binaries (`@keelcode-ai/keelcode`), and since the native packages only target linux/darwin/win32 there is no Android variant — CorexTerm downloads the `linux-arm64` native binary straight from the npm registry instead of using `bun i -g`.
 
 ## Dependencies
 

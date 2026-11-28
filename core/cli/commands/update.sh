@@ -14,7 +14,7 @@ update_main() {
     echo
     log_info "Available targets:"
     echo
-    list_item "core       - Update only Core-Termux framework"
+    list_item "corex      - Update only CorexTerm framework"
     list_item "lang       - Update language packages (pkg upgrade)"
     list_item "db         - Update databases"
     list_item "ai         - Update AI tools (npm/pip/pkg)"
@@ -730,24 +730,24 @@ _update_specific_tools() {
   esac
 }
 
-# Actualizar Core-Termux
+# Actualizar CorexTerm
 update_core() {
   separator
-  box "◈ UPDATING CORE-TERMUX ◈"
+  box "◈ UPDATING CODEXTERM ◈"
   separator
   echo
 
   if [[ -d "$CORE_PATH/../.git" ]]; then
-    loading "Updating Core-Termux" _update_core_repo
+    loading "Updating CorexTerm" _update_core_repo
     local rc=$?
 
     echo
     if [[ $rc -eq 0 ]]; then
-      log_success "Core-Termux updated"
+      log_success "CorexTerm updated"
     elif [[ $rc -eq 2 ]]; then
-      log_success "Core-Termux is already up to date"
+      log_success "CorexTerm is already up to date"
     else
-      log_error "Failed to update Core-Termux"
+      log_error "Failed to update CorexTerm"
       log_info "Check your internet connection or run git pull manually"
     fi
 

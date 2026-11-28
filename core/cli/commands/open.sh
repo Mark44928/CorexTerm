@@ -55,7 +55,7 @@ open_help() {
 	echo
 	separator_section "Targets"
 	echo
-	printf "    ${D_GREEN}%-14s${D_NC} ${D_DIM}%s${D_NC}\n" "core" "Core-Termux documentation"
+	printf "    ${D_GREEN}%-14s${D_NC} ${D_DIM}%s${D_NC}\n" "corex" "CorexTerm documentation"
 	printf "    ${D_GREEN}%-14s${D_NC} ${D_DIM}%s${D_NC}\n" "devcorex" "DevCoreX website"
 	printf "    ${D_GREEN}%-14s${D_NC} ${D_DIM}%s${D_NC}\n" "lang" "Language modules"
 	printf "    ${D_GREEN}%-14s${D_NC} ${D_DIM}%s${D_NC}\n" "db" "Database modules"

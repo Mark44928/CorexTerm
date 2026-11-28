@@ -11,7 +11,7 @@ AI-powered coding agent that runs in your terminal
 
 ## Description
 
-Cursor CLI (cursor-agent) is an AI-powered coding agent from Cursor that operates directly in your terminal. It provides intelligent code generation, editing, and debugging assistance. Since Cursor is not open source, the binary is downloaded directly from Cursor's CDN. The package is a Node.js application bundled with its own Node.js runtime. Core-Termux offers three installation methods: native with glibc support for best performance, native + proot to bypass "bad system call" errors, or via proot-distro Ubuntu container for maximum compatibility.
+Cursor CLI (cursor-agent) is an AI-powered coding agent from Cursor that operates directly in your terminal. It provides intelligent code generation, editing, and debugging assistance. Since Cursor is not open source, the binary is downloaded directly from Cursor's CDN. The package is a Node.js application bundled with its own Node.js runtime. CorexTerm offers three installation methods: native with glibc support for best performance, native + proot to bypass "bad system call" errors, or via proot-distro Ubuntu container for maximum compatibility.
 
 ## Dependencies
 

@@ -39,5 +39,5 @@ core update ui --font
 
 - Installed to `~/.termux/font.ttf`
 - Restart Termux after installation to apply
-- Bundled with Core-Termux assets
+- Bundled with CorexTerm assets
 

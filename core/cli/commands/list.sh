@@ -290,7 +290,7 @@ _list_ui() {
   table_row "Meslo Nerd Font" "--font" "$(_check_file "$HOME/.termux/font.ttf")"
   table_row "Extra Keys" "--extra-keys" "$(_check_extra_keys)"
   table_row "Cursor Color" "--cursor" "$(_check_file "$HOME/.termux/colors.properties")"
-  table_row "Startup Banner" "--banner" "$(_grep_config "$HOME/.zshrc" "# ===== Core-Termux Banner =====" "$HOME/.bashrc")"
+  table_row "Startup Banner" "--banner" "$(_grep_config "$HOME/.zshrc" "# ===== CorexTerm Banner =====" "$HOME/.bashrc")"
   table_end
 
   echo

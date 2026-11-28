@@ -11,7 +11,7 @@ A terminal-native AI coding partner—and an agent engine you can build on.
 
 ## Description
 
-Work with Qoder around your codebase from the terminal.Turn ideas into working software - from building and debugging to shipping. Core-Termux offers three installation methods: native with glibc support for best performance, native + proot to bypass "bad system call" errors, or via proot-distro Ubuntu container for maximum compatibility.
+Work with Qoder around your codebase from the terminal.Turn ideas into working software - from building and debugging to shipping. CorexTerm offers three installation methods: native with glibc support for best performance, native + proot to bypass "bad system call" errors, or via proot-distro Ubuntu container for maximum compatibility.
 
 ## Dependencies
 

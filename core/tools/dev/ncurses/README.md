@@ -38,5 +38,5 @@ core update dev --ncurses
 ## Notes
 
 - Commands: `tput`, `clear`, `reset`, `toe`
-- Used by Core-Termux for UI components and progress bars
+- Used by CorexTerm for UI components and progress bars
 

@@ -38,7 +38,7 @@ core update dev --jq
 ## Notes
 
 - Command: `jq`
-- Used extensively by Core-Termux for JSON parsing
+- Used extensively by CorexTerm for JSON parsing
 - Supports complex queries and transformations
 - Customizable output formatting
 
