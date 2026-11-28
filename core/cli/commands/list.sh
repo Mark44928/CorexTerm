@@ -214,7 +214,6 @@ _list_dev() {
   table_row "Bat" "--bat" "$(_check_pkg "bat")"
   table_row "Proot" "--proot" "$(_check_pkg "proot")"
   table_row "Ncurses Utils" "--ncurses" "$(_check_pkg "ncurses-utils")"
-  table_row "Tmate" "--tmate" "$(_check_pkg "tmate")"
   table_row "Tmux" "--tmux" "$(_check_pkg "tmux")"
   table_row "OpenSSH" "--openssh" "$(_check_pkg "openssh")"
   table_row "Cloudflared" "--cloudflared" "$(_check_pkg "cloudflared")"

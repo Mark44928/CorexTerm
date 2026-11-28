@@ -391,10 +391,6 @@ _install_specific_tools() {
         install_ncurses
         case $? in 0) ((installed_count++));; 1) ((failed_count++));; esac
         ;;
-      tmate)
-        loading "Installing Tmate" pkg install tmate &>>"$LOG_FILE"
-        case $? in 0) ((installed_count++));; 1) ((failed_count++));; esac
-        ;;
       tmux)
         install_tmux
         case $? in 0) ((installed_count++));; 1) ((failed_count++));; esac
