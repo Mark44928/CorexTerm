@@ -171,6 +171,18 @@ _install_specific_tools() {
         install_chatchain
         case $? in 0) ((installed_count++));; 1) ((failed_count++));; esac
         ;;
+      continue)
+        install_continue
+        case $? in 0) ((installed_count++));; 1) ((failed_count++));; esac
+        ;;
+      aider)
+        install_aider
+        case $? in 0) ((installed_count++));; 1) ((failed_count++));; esac
+        ;;
+      crush)
+        install_crush
+        case $? in 0) ((installed_count++));; 1) ((failed_count++));; esac
+        ;;
       muse-code)
         install_muse_code
         case $? in 0) ((installed_count++));; 1) ((failed_count++));; esac

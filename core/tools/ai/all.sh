@@ -15,6 +15,9 @@ AI_TOOLS=(
   "codex"
   "opencode"
   "chatchain"
+  "continue"
+  "aider"
+  "crush"
   "muse-code"
   "qoder"
   "kilocode-cli"
@@ -57,6 +60,9 @@ source "$(dirname "$BASH_SOURCE")/ollama/install.sh"
 source "$(dirname "$BASH_SOURCE")/codex/install.sh"
 source "$(dirname "$BASH_SOURCE")/opencode/install.sh"
 source "$(dirname "$BASH_SOURCE")/chatchain/install.sh"
+source "$(dirname "$BASH_SOURCE")/continue/install.sh"
+source "$(dirname "$BASH_SOURCE")/aider/install.sh"
+source "$(dirname "$BASH_SOURCE")/crush/install.sh"
 source "$(dirname "$BASH_SOURCE")/muse-code/install.sh"
 source "$(dirname "$BASH_SOURCE")/qoder/install.sh"
 source "$(dirname "$BASH_SOURCE")/kilocode-cli/install.sh"
@@ -132,6 +138,18 @@ install_all_ai_tools() {
       ;;
     chatchain)
       loading "Installing ChatChain" install_chatchain
+      case $? in 0) ((installed_count++));; 1) ((failed_count++));; esac
+      ;;
+    continue)
+      loading "Installing Continue CLI" install_continue
+      case $? in 0) ((installed_count++));; 1) ((failed_count++));; esac
+      ;;
+    aider)
+      loading "Installing Aider" install_aider
+      case $? in 0) ((installed_count++));; 1) ((failed_count++));; esac
+      ;;
+    crush)
+      loading "Installing Crush" install_crush
       case $? in 0) ((installed_count++));; 1) ((failed_count++));; esac
       ;;
     muse-code)
@@ -304,6 +322,18 @@ uninstall_all_ai_tools() {
       ;;
     chatchain)
       uninstall_chatchain
+      case $? in 0) ((uninstalled_count++));; 1) ((failed_count++));; esac
+      ;;
+    continue)
+      uninstall_continue
+      case $? in 0) ((uninstalled_count++));; 1) ((failed_count++));; esac
+      ;;
+    aider)
+      uninstall_aider
+      case $? in 0) ((uninstalled_count++));; 1) ((failed_count++));; esac
+      ;;
+    crush)
+      uninstall_crush
       case $? in 0) ((uninstalled_count++));; 1) ((failed_count++));; esac
       ;;
     muse-code)
