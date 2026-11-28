@@ -12,7 +12,6 @@ TOOLS_PACKAGES=(
 	"bat"
 	"proot"
 	"ncurses"
-	"tmate"
 	"tmux"
 	"openssh"
 	"cloudflared"
@@ -62,7 +61,6 @@ source "$(dirname "$BASH_SOURCE")/lsd/install.sh"
 source "$(dirname "$BASH_SOURCE")/bat/install.sh"
 source "$(dirname "$BASH_SOURCE")/proot/install.sh"
 source "$(dirname "$BASH_SOURCE")/ncurses/install.sh"
-source "$(dirname "$BASH_SOURCE")/tmate/install.sh"
 source "$(dirname "$BASH_SOURCE")/tmux/install.sh"
 source "$(dirname "$BASH_SOURCE")/openssh/install.sh"
 source "$(dirname "$BASH_SOURCE")/cloudflared/install.sh"
@@ -110,10 +108,6 @@ install_all_dev() {
 			;;
 		ncurses)
 			loading "Installing Ncurses Utils" install_ncurses
-			case $? in 0) ((installed_count++));; 1) ((failed_count++));; esac
-			;;
-		tmate)
-			loading "Installing Tmate" install_tmate
 			case $? in 0) ((installed_count++));; 1) ((failed_count++));; esac
 			;;
 		tmux)
@@ -216,10 +210,6 @@ uninstall_all_dev() {
 			loading "Uninstalling Ncurses Utils" uninstall_ncurses
 			case $? in 0) ((uninstalled_count++));; 1) ((failed_count++));; esac
 			;;
-		tmate)
-			loading "Uninstalling Tmate" uninstall_tmate
-			case $? in 0) ((uninstalled_count++));; 1) ((failed_count++));; esac
-			;;
 		tmux)
 			loading "Uninstalling Tmux" uninstall_tmux
 			case $? in 0) ((uninstalled_count++));; 1) ((failed_count++));; esac
@@ -306,9 +296,6 @@ update_all_dev() {
     ncurses)
       update_ncurses
       ;;
-    tmate)
-      update_tmate
-      ;;
     tmux)
       update_tmux
       ;;
@@ -390,10 +377,6 @@ reinstall_all_dev() {
       loading "Reinstalling Ncurses Utils" reinstall_ncurses
       case $? in 0) ((reinstalled_count++));; 1) ((failed_count++));; esac
       ;;
-		tmate)
-			loading "Reinstalling Tmate" reinstall_tmate
-			case $? in 0) ((reinstalled_count++));; 1) ((failed_count++));; esac
-			;;
 		tmux)
 			loading "Reinstalling Tmux" reinstall_tmux
 			case $? in 0) ((reinstalled_count++));; 1) ((failed_count++));; esac
