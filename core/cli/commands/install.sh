@@ -15,7 +15,7 @@ install_main() {
     log_info "Available targets:"
     echo
     list_item "lang       - Language packages (Node.js, Python, Perl, PHP, Rust, C, C++, Go)"
-    list_item "db         - Databases (PostgreSQL, MariaDB, SQLite, MongoDB)"
+    list_item "db         - Databases (PostgreSQL, MariaDB, SQLite, mongosh)"
     list_item "ai         - AI tools (OpenCode, Gentle AI, Claude Code, etc.)"
     list_item "editor     - Code editor (Neovim + NvChad)"
     list_item "dev        - Development tools"
