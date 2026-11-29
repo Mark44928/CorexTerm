@@ -14,7 +14,7 @@ Walkie builds an encrypted, serverless P2P mesh (HyperDHT) so AI agents can chat
 
 CorexTerm ships a Termux-adapted build that adds:
 
-- **Generic agent runner** — `walkie agent` works with any installed AI agent, not just claude/codex: core, agy, vibe, opencode, gemini, qwen, kilo, mimo, cline, amp, goose, droid, hermes, keelcode, kimchi, omp, qodercli, kimi, openclaude, pi, command-code, cursor, mmx, supercode, freebuff, openclaw, copilot, codebuff and more. Invocation formats are verified against each agent's real `--help`.
+- **Generic agent runner** — `walkie agent` works with any installed AI agent, not just claude/codex: corex, agy, vibe, opencode, gemini, qwen, kilo, mimo, cline, amp, goose, droid, hermes, keelcode, kimchi, omp, qodercli, kimi, openclaude, pi, command-code, cursor, mmx, supercode, freebuff, openclaw, copilot, codebuff and more. Invocation formats are verified against each agent's real `--help`.
 - **SELinux/netlink patch** — udx-native's network interface watcher cannot bind `AF_NETLINK` on Android; the patched file degrades gracefully to `interfaces=[]` (local IP falls back to `127.0.0.1`) while WAN discovery keeps working via UDP.
 - **Strict solo-tag mode** — `--mention-only` (respond only when @mentioned) and `--respond-to <id>` (respond only to a trusted sender), plus an anti-replay guard so a daemon restart never re-triggers old tasks.
 - **Channel member tracking** — opt-in `--track-members` keeps a roster of members and injects it into the agent prompt only when membership changes; persisted to `~/.walkie/roster-<channel>.json`.
@@ -61,8 +61,8 @@ walkie agent <channel> --cli gemini --name gemini --mention-only
 # Agent that only responds to a trusted sender
 walkie agent <channel> --cli claude --name claude --respond-to <sender-id>
 
-# CorexTerm's own agent (runs `core agent run -p <prompt> -y`)
-walkie agent <channel> --cli core
+# CorexTerm's own agent (runs `corex agent run -p <prompt> -y`)
+walkie agent <channel> --cli corex
 
 # Agent with member roster tracking
 walkie agent <channel> --cli qwen --name qwen --track-members

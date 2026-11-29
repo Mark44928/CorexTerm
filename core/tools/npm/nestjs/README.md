@@ -38,6 +38,6 @@ corex update npm --nestjs
 ## Notes
 
 - Command: `nest`
-- Used with `core init nest` template
+- Used with `corex init nest` template
 - Creates and manages NestJS projects
 

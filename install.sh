@@ -231,7 +231,7 @@ clone_repo() {
 }
 
 create_symlink() {
-  log_step 4 "Creating core command"
+  log_step 4 "Creating corex command"
 
   rm -f "$PREFIX/bin/core" "$PREFIX/bin/corex"
   ln -sf "$CORE_DATA/core/bin/core" "$PREFIX/bin/corex"

@@ -1009,7 +1009,7 @@ The tip system:
 - Never shows the same tip twice in a row
 - Covers every module and command in the framework
 
-To refresh the tips pool or customize them, edit `core/utils/banner.sh`.
+To refresh the tips pool or customize them, edit `corex/utils/banner.sh`.
 
 ---
 

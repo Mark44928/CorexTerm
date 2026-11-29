@@ -12,7 +12,7 @@ The official Hugging Face Hub CLI — download, upload, and manage models, datas
 
 `hf` is the official command-line interface for the Hugging Face Hub. It replaces the deprecated `huggingface-cli` command and provides a single tool for everything Hub-related: downloading and uploading models/datasets, managing Spaces and buckets, running Jobs, deploying Inference Endpoints, opening sandboxes, handling discussions and webhooks, browsing papers and collections, managing the local cache, and more.
 
-## Install via core
+## Install via corex
 
 ```bash
 corex install ai --hugging-face

@@ -1,7 +1,7 @@
 #!/data/data/com.termux/files/usr/bin/bash
 
 # ============================================================
-# agent_actions.sh — markdown-driven actions for `core agent run`.
+# agent_actions.sh — markdown-driven actions for `corex agent run`.
 #
 # The model NEVER creates files or runs commands itself. It only
 # answers in markdown. bash reads that markdown and finds:
@@ -694,7 +694,7 @@ AGENT_ESC_MARKER=$'\x01\x02'
 # agent_at_preview_cmd — fzf --preview command that renders a file
 # (or directory) inside a box: a ┌─ header with the path, the
 # contents indented with a │ border, and a └─ footer with the line
-# count. Self-contained (runs under sh inside fzf), no core fns.
+# count. Self-contained (runs under sh inside fzf), no corex fns.
 # ------------------------------------------------------------
 agent_at_preview_cmd() {
 	cat <<'FZF_PREVIEW'

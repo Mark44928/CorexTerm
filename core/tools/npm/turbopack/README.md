@@ -34,7 +34,7 @@ uses bionic libc. The toolchain:
 ## Init a new project
 
 ```bash
-core init next
+corex init next
 ```
 
 Adds `pnpm.supportedArchitectures` for multi-platform native bindings, installs

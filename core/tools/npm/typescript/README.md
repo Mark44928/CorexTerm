@@ -39,5 +39,5 @@ corex update npm --typescript
 
 - Command: `tsc`
 - Installed as a global npm package
-- Required for `core init` templates (Next.js, React, Express, NestJS)
+- Required for `corex init` templates (Next.js, React, Express, NestJS)
 

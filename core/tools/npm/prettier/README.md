@@ -38,6 +38,6 @@ corex update npm --prettier
 ## Notes
 
 - Command: `prettier`
-- Used in `core init` templates with `prettier-plugin-tailwindcss`
+- Used in `corex init` templates with `prettier-plugin-tailwindcss`
 - Supports most popular file formats
 

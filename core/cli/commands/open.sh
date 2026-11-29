@@ -18,7 +18,7 @@ open_main() {
 	site)
 		url="$OPEN_BASE_URL"
 		;;
-	core | help)
+	corex | help)
 		url="$OPEN_BASE_URL"
 		;;
 	lang | db | ai | editor | dev | npm | shell | ui | auto)

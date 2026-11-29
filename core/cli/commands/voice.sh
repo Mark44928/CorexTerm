@@ -5,11 +5,11 @@ import "@/utils/colors"
 
 voice_help() {
 	echo
-	box "CORE VOICE — Speech-to-Agent"
+	box "COREX VOICE — Speech-to-Agent"
 	echo
 	log_info "Capture voice from the microphone, review it in nvim, copy to clipboard, and launch an AI agent."
 	echo
-	log_info "Usage: core voice [agent]"
+	log_info "Usage: corex voice [agent]"
 	echo
 	separator_section "Agents"
 	echo
@@ -30,12 +30,12 @@ voice_help() {
 	echo
 	separator_section "Examples"
 	echo
-	printf "    ${D_CYAN}core voice${D_NC}                   # Show this help\n"
-	printf "    ${D_CYAN}core voice opencode${D_NC}          # Capture → nvim → opencode\n"
-	printf "    ${D_CYAN}core voice qoder${D_NC}             # Capture → nvim → qoder\n"
-	printf "    ${D_CYAN}core voice claude-code${D_NC}       # Capture → nvim → claude -p\n"
-	printf "    ${D_CYAN}core voice text${D_NC}              # Capture → nvim → print to stdout\n"
-	printf "    ${D_CYAN}core voice !${D_NC}                 # Alias for 'text'\n"
+	printf "    ${D_CYAN}corex voice${D_NC}                   # Show this help\n"
+	printf "    ${D_CYAN}corex voice opencode${D_NC}          # Capture → nvim → opencode\n"
+	printf "    ${D_CYAN}corex voice qoder${D_NC}             # Capture → nvim → qoder\n"
+	printf "    ${D_CYAN}corex voice claude-code${D_NC}       # Capture → nvim → claude -p\n"
+	printf "    ${D_CYAN}corex voice text${D_NC}              # Capture → nvim → print to stdout\n"
+	printf "    ${D_CYAN}corex voice !${D_NC}                 # Alias for 'text'\n"
 	echo
 	separator_section "Requirements"
 	echo

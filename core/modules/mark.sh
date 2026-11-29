@@ -66,6 +66,6 @@ install_mark() {
 	echo
 	list_item "cd $MARK_DIR/<repo> && python3 -m <module>   (Python tools)"
 	list_item "cd $MARK_DIR/<repo> && make && ./<bin>        (C++ tools)"
-	list_item "Run: ${D_CYAN}core fleet${D_NC} to see the catalogue"
+	list_item "Run: ${D_CYAN}corex fleet${D_NC} to see the catalogue"
 	echo
 }
