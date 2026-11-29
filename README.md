@@ -3,7 +3,6 @@
 > **CorexTerm fork additions (Mark44928):**
 > - `corex fleet` — catalogue of the 19-repo Mark44928 family (games, calculators, tools, themes)
 > - `corex install mark` — clone the whole fleet into `~/Mark44928`
-> - `corex install ai --muse-code` — Meta's Muse Code CLI, proot-patched for Android (SIGSYS fix)
 >
 > Upstream: [DevCoreXOfficial/core-termux](https://github.com/DevCoreXOfficial/core-termux)
 
