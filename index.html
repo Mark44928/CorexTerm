@@ -3,106 +3,35 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>CorexTerm — modular dev environment for Termux + Linux</title>
-<meta name="description" content="CorexTerm — a modular dev environment for Termux + Linux with the Mark44928 fleet and the corex CLI.">
+<title>CorexTerm</title>
+<meta name="description" content="Modular dev environment for Termux + Linux with the Mark44928 fleet and the corex CLI.">
+<meta name="author" content="Mark44928">
 <meta name="theme-color" content="#0C1F17">
-<link rel="canonical" href="https://mark44928.github.io/CorexTerm/">
-<meta property="og:title" content="CorexTerm — dev environment for Termux + Linux">
-<meta property="og:description" content="A modular dev environment for Termux + Linux with the Mark44928 fleet and the corex CLI.">
-<meta property="og:url" content="https://mark44928.github.io/CorexTerm/">
-<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://mark44928.github.io/core-termux/">
 <style>
-  :root { --bg:#0C1F17; --panel:#0E1B2E; --line:#1b3a2a; --ink:#C9E4CE; --green:#7BD88F; --mint:#63C9A8; --dim:#558b2f; }
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  body {
-    font-family: ui-monospace, "Cascadia Code", "JetBrains Mono", monospace;
-    background: var(--bg);
-    color: var(--ink); min-height: 100vh; line-height: 1.55;
-    -webkit-font-smoothing: antialiased;
-  }
-  a { color: var(--green); text-decoration: none; }
-  a:hover { text-decoration: underline; text-underline-offset: 3px; }
-  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
-
-  /* terminal hero */
-  .hero { padding: clamp(2.5rem, 6vw, 4.5rem) 0 2rem; }
-  .kicker { display: inline-flex; align-items: center; gap: .5rem; font-size: .72rem; letter-spacing: .22em; text-transform: uppercase; color: var(--mint); border: 1px solid var(--line); padding: .35rem .7rem; border-radius: 999px; margin-bottom: 1.3rem; }
-  .kicker::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--green); box-shadow: 0 0 8px var(--green); }
-  h1 { font-size: clamp(2.4rem, 7vw, 4rem); letter-spacing: -0.02em; line-height: .95; font-weight: 700; }
-  .lede { margin-top: 1.2rem; color: #9fc4ad; max-width: 54ch; font-size: 1.05rem; }
-  .cta { display: flex; flex-wrap: wrap; gap: .7rem; margin-top: 1.8rem; }
-  .btn { display: inline-flex; align-items: center; gap: .5rem; padding: .8rem 1.3rem; border-radius: .6rem; font-weight: 600; font-size: .92rem; border: 1px solid var(--line); transition: transform .15s, box-shadow .15s; }
-  .btn-primary { background: var(--green); color: #06130c; border-color: var(--green); }
-  .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 10px 24px -8px rgba(123,216,143,.5); text-decoration: none; }
-  .btn-ghost { color: var(--ink); }
-  .btn-ghost:hover { border-color: var(--green); text-decoration: none; }
-
-  /* big terminal window */
-  .term { margin-top: 2.2rem; background: #08130d; border: 1px solid var(--line); border-radius: .9rem; overflow: hidden; box-shadow: 0 30px 60px -30px rgba(0,0,0,.7); }
-  .term-bar { display: flex; align-items: center; gap: .45rem; padding: .6rem .8rem; background: #0b1a12; border-bottom: 1px solid var(--line); }
-  .dot { width: 10px; height: 10px; border-radius: 50%; }
-  .dot.r { background: #ff5f56; } .dot.y { background: #ffbd2e; } .dot.g { background: #27c93f; }
-  .term-title { margin-left: .5rem; color: var(--dim); font-size: .72rem; }
-  .term-body { padding: 1rem 1.2rem; font-size: .84rem; line-height: 1.7; white-space: pre-wrap; }
-  .term-body .p { color: var(--mint); } .term-body .o { color: var(--green); font-weight: 600; } .term-body .c { color: var(--dim); }
-
-  /* command palette grid */
-  .palette { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: .8rem; overflow: hidden; margin: 2.2rem 0; }
-  .palette div { background: var(--panel); padding: 1rem 1.2rem; transition: background .15s; }
-  .palette div:hover { background: #10233a; }
-  .palette code { color: var(--green); font-size: .9rem; }
-  .palette span { display: block; color: #8fb3a0; font-size: .84rem; margin-top: .2rem; }
-
-  pre { background: #08130d; border: 1px solid var(--line); border-left: 3px solid var(--green); border-radius: .6rem; padding: 1rem 1.2rem; overflow-x: auto; font-size: .84rem; line-height: 1.6; }
-  pre .c { color: var(--dim); }
-  footer { margin: 2.5rem 0 3rem; padding-top: 1.2rem; border-top: 1px solid var(--line); color: var(--dim); font-size: .8rem; }
-  @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
-.hero > *:nth-child(2){display:none}
+  body { font-family: ui-monospace, monospace; max-width: 640px; margin: 0 auto; padding: 2rem 1rem; background: #0C1F17; color: #C9E4CE; line-height: 1.6; }
+  h1 { font-size: 1.6rem; margin-bottom: 0.25rem; }
+  h2 { font-size: 1rem; margin-top: 1.5rem; }
+  p, li { color: #9fc4ad; }
+  a { color: #7BD88F; }
+  pre { background: #08130d; padding: 0.8rem; overflow-x: auto; font-size: 0.85rem; }
+  hr { border: 0; border-top: 1px solid #1b3a2a; margin: 1.5rem 0; }
+  footer { color: #558b2f; font-size: 0.8rem; margin-top: 2rem; }
 </style>
 </head>
 <body>
-<div class="wrap">
 
-  <header class="hero">
-    <span class="kicker">modular dev environment · termux + linux</span>
-    <h1>CorexTerm</h1>
-    <p class="lede">One <code>corex</code> CLI to install and manage languages, databases, AI agents, editors and shell — plus the whole Mark44928 fleet, one command away.</p>
-    <div class="cta">
-      <a class="btn btn-primary" href="https://github.com/Mark44928/CorexTerm">Source →</a>
-      <a class="btn btn-ghost" href="https://mark44928.github.io/Mark44928/">Fleet hub</a>
-    </div>
+<h1>CorexTerm</h1>
+<p>Modular dev environment for Termux + Linux with the Mark44928 fleet and the corex CLI.</p>
 
-    <div class="term" aria-hidden="true">
-      <div class="term-bar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="term-title">corex — zsh</span></div>
-      <div class="term-body"><span class="c">◈ CODEXTERM v4.27.2 ◈</span>
+<p><a href="https://github.com/Mark44928/core-termux">Source</a></p>
 
-<span class="p">➜</span> corex install lang db ai
-<span class="o">✔</span> <span class="c">Node, Python, Rust, Go, PostgreSQL, OpenCode…</span>
+<hr>
 
-<span class="p">➜</span> corex fleet
-<span class="o">✔</span> <span class="c">19 repos · games, calculators, themes, tools</span>
+<h2>Quick start</h2>
+<pre>curl -fsSL https://raw.githubusercontent.com/Mark44928/CorexTerm/main/install.sh | bash</pre>
 
-<span class="p">➜</span> corex install mark
-<span class="o">✔</span> <span class="c">cloned into ~/Mark44928</span></div>
-    </div>
-  </header>
+<footer>MIT · Termux + Linux</footer>
 
-  <div class="palette">
-    <div><code>corex install lang</code><span>Node, Bun, Python, Rust, C/C++, Go</span></div>
-    <div><code>corex install db</code><span>PostgreSQL, MariaDB, SQLite, Redis</span></div>
-    <div><code>corex install ai</code><span>OpenCode, Claude Code, Crush, Muse Code</span></div>
-    <div><code>corex install editor</code><span>Neovim + NvChad + plugins</span></div>
-    <div><code>corex fleet</code><span>the 19-repo Mark44928 catalogue</span></div>
-    <div><code>corex install mark</code><span>clone the whole fleet</span></div>
-  </div>
-
-  <pre><span class="c"># install CorexTerm</span>
-curl -fsSL https://raw.githubusercontent.com/Mark44928/CorexTerm/main/install.sh | bash
-
-<span class="c"># then</span>
-corex</pre>
-
-  <footer>CorexTerm · MIT · Termux + Linux · upstream: DevCoreXOfficial/core-termux</footer>
-</div>
 </body>
 </html>
