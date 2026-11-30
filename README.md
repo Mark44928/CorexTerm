@@ -11,10 +11,6 @@
 <img src="docs/screenshot-cli.png" width="640" alt="CorexTerm CLI screenshot">
 
 <p align="center">
-  <img src="assets/images/logo.svg" alt="CorexTerm Logo" width="600">
-</p>
-
-<p align="center">
   <strong>BUILD. CODE. AUTOMATE.</strong>
 </p>
 
