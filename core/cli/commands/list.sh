@@ -86,6 +86,16 @@ _list_lang() {
   table_row "Zig" "--zig" "$(_check_pkg "zig")"
   table_row "Dart" "--dart" "$(_check_pkg "dart")"
   table_row "GHC" "--ghc" "$(_check_pkg "ghc")"
+  table_row "Java (OpenJDK 17)" "--openjdk-17" "$(_check_pkg "openjdk-17")"
+  table_row "Lua" "--lua51" "$(_check_pkg "lua51")"
+  table_row "OCaml" "--ocaml" "$(_check_pkg "ocaml")"
+  table_row "Elixir" "--elixir" "$(_check_pkg "elixir")"
+  table_row "Erlang" "--erlang" "$(_check_pkg "erlang")"
+  table_row "Scala" "--scala" "$(_check_pkg "scala")"
+  table_row "Kotlin" "--kotlin" "$(_check_pkg "kotlin")"
+  table_row "Racket" "--racket" "$(_check_pkg "racket")"
+  table_row "Groovy" "--groovy" "$(_check_pkg "groovy")"
+  table_row "D (LDC)" "--ldc" "$(_check_pkg "ldc")"
   table_end
 
   echo
@@ -264,6 +274,18 @@ _list_dev() {
   table_row "socat" "--socat" "$(_check_pkg "socat")"
   table_row "choose" "--choose" "$(_check_pkg "choose")"
   table_row "bmon" "--bmon" "$(_check_pkg "bmon")"
+  table_row "CMake" "--cmake" "$(_check_pkg "cmake")"
+  table_row "Ninja" "--ninja" "$(_check_pkg "ninja")"
+  table_row "GDB" "--gdb" "$(_check_pkg "gdb")"
+  table_row "LLDB" "--lldb" "$(_check_pkg "lldb")"
+  table_row "strace" "--strace" "$(_check_pkg "strace")"
+  table_row "ncdu" "--ncdu" "$(_check_pkg "ncdu")"
+  table_row "duf" "--duf" "$(_check_pkg "duf")"
+  table_row "dust" "--dust" "$(_check_pkg "dust")"
+  table_row "procs" "--procs" "$(_check_pkg "procs")"
+  table_row "valgrind" "--valgrind" "$(_check_pkg "valgrind")"
+  table_row "fish" "--fish" "$(_check_pkg "fish")"
+  table_row "nushell" "--nushell" "$(_check_pkg "nushell")"
   table_end
 
   echo

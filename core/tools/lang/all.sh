@@ -19,6 +19,16 @@ LANGUAGE_PACKAGES=(
   "zig"
   "dart"
   "ghc"
+  "openjdk-17"
+  "lua51"
+  "ocaml"
+  "elixir"
+  "erlang"
+  "scala"
+  "kotlin"
+  "racket"
+  "groovy"
+  "ldc"
 )
 
 source "$(dirname "$BASH_SOURCE")/nodejs/install.sh"

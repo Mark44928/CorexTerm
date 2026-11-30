@@ -62,6 +62,18 @@ TOOLS_PACKAGES=(
 	"superfile"
 	"choose"
 	"bmon"
+	"cmake"
+	"ninja"
+	"gdb"
+	"lldb"
+	"strace"
+	"ncdu"
+	"duf"
+	"dust"
+	"procs"
+	"valgrind"
+	"fish"
+	"nushell"
 )
 
 source "$(dirname "$BASH_SOURCE")/gh/install.sh"
