@@ -272,7 +272,7 @@ $ corex env set
     │  (input will be hidden)
     └─▶ ●●●●●●●●●●●●●●
 
-    ✔ Variable OPENAI_API_KEY set in .zshrc
+     Variable OPENAI_API_KEY set in .zshrc
     • Run: source .zshrc to apply
 
 $ corex env ls
@@ -362,7 +362,7 @@ $ corex brain save
     After hours testing, the definitive combination...
     [Ctrl+D]
 
-    ✔ Memory saved to frontend/2026-06-23_react-hook-form-zod-patterns.md
+     Memory saved to frontend/2026-06-23_react-hook-form-zod-patterns.md
 ```
 
 ---
@@ -664,17 +664,17 @@ $ cd my-next-app && corex init next
     └─▶ y
 
 ─────────────────── Creating folder structure ────────────────
-    ✔ Created src/components/ui
-    ✔ Created src/components/layout
-    ✔ Created src/services
-    ✔ Created src/hooks
-    ✔ Created src/store
-    ✔ Created src/types
-    ✔ Created src/config
-    ✔ Created src/providers
+     Created src/components/ui
+     Created src/components/layout
+     Created src/services
+     Created src/hooks
+     Created src/store
+     Created src/types
+     Created src/config
+     Created src/providers
 
 ──────────────────────────────────────────────────────────────
-    ✔ Next.js configured!
+     Next.js configured!
 ──────────────────────────────────────────────────────────────
 ```
 
@@ -1158,7 +1158,7 @@ $ corex
 
 ── Update Available ─────────────────────────────────
 
-⚠ New version available: 4.27.1 (current: 4.27.0)
+ New version available: 4.27.1 (current: 4.27.0)
 
 ➜ Run: corex update to update
 ```
