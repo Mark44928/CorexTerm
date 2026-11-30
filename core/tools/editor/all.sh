@@ -11,6 +11,8 @@ EDITOR_COMPONENTS=(
 	"micro"
 	"vim"
 	"nano"
+	"emacs"
+	"joe"
 )
 
 source "$(dirname "$BASH_SOURCE")/neovim/install.sh"

@@ -24,6 +24,18 @@ NODE_PACKAGES=(
 	"webpack"
 	"vite"
 	"turbo"
+	"typescript-language-server"
+	"netlify-cli"
+	"wrangler"
+	"firebase-tools"
+	"supabase"
+	"commitizen"
+	"concurrently"
+	"cross-env"
+	"rimraf"
+	"serve"
+	"json-server"
+	"standard-version"
 )
 
 source "$(dirname "$BASH_SOURCE")/typescript/install.sh"

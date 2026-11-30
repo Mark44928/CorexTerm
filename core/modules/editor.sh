@@ -24,6 +24,12 @@ install_editor() {
 	echo
 	list_item "Neovim (code editor)"
 	list_item "NvChad (framework for Neovim)"
+	list_item "Helix (modal editor)"
+	list_item "micro (easy editor)"
+	list_item "Vim"
+	list_item "Nano"
+	list_item "Emacs"
+	list_item "Joe"
 	list_item "GitHub Copilot (AI code assistant)"
 	list_item "CodeCompanion (AI chat assistant)"
 	echo

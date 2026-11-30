@@ -200,6 +200,12 @@ _list_editor() {
   table_start "Component" "Install Flag" "Status"
   table_row "Neovim" "--neovim" "$(_check_pkg "neovim")"
   table_row "NvChad Config" "--nvchad" "$(_check_dir "$HOME/.config/nvim")"
+  table_row "Helix" "--helix" "$(_check_pkg "helix")"
+  table_row "micro" "--micro" "$(_check_pkg "micro")"
+  table_row "Vim" "--vim" "$(_check_pkg "vim")"
+  table_row "Nano" "--nano" "$(_check_pkg "nano")"
+  table_row "Emacs" "--emacs" "$(_check_pkg "emacs")"
+  table_row "Joe" "--joe" "$(_check_pkg "joe")"
   table_end
 
   echo
@@ -322,6 +328,18 @@ _list_npm() {
   table_row "webpack" "--webpack" "webpack" "$(_check_cmd "webpack")"
   table_row "vite" "--vite" "vite" "$(_check_cmd "vite")"
   table_row "turbo" "--turbo" "turbo" "$(_check_cmd "turbo")"
+  table_row "ts-language-server" "--typescript-language-server" "tsserver" "$(_check_cmd "tsserver")"
+  table_row "Netlify CLI" "--netlify-cli" "netlify" "$(_check_cmd "netlify")"
+  table_row "Wrangler" "--wrangler" "wrangler" "$(_check_cmd "wrangler")"
+  table_row "Firebase Tools" "--firebase-tools" "firebase" "$(_check_cmd "firebase")"
+  table_row "Supabase" "--supabase" "supabase" "$(_check_cmd "supabase")"
+  table_row "Commitizen" "--commitizen" "cz" "$(_check_cmd "cz")"
+  table_row "concurrently" "--concurrently" "concurrently" "$(_check_cmd "concurrently")"
+  table_row "cross-env" "--cross-env" "cross-env" "$(_check_cmd "cross-env")"
+  table_row "rimraf" "--rimraf" "rimraf" "$(_check_cmd "rimraf")"
+  table_row "serve" "--serve" "serve" "$(_check_cmd "serve")"
+  table_row "json-server" "--json-server" "json-server" "$(_check_cmd "json-server")"
+  table_row "standard-version" "--standard-version" "standard-version" "$(_check_cmd "standard-version")"
   table_end
 
   echo
