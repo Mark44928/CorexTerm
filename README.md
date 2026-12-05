@@ -1,5 +1,7 @@
 # CorexTerm — Modular Dev Environment
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 > **CorexTerm fork additions (Mark44928):**
 > - `corex fleet` — catalogue of the 19-repo Mark44928 family (games, calculators, tools, themes)
 > - `corex install mark` — clone the whole fleet into `~/Mark44928`
