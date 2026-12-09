@@ -8,7 +8,7 @@ import "@/utils/colors"
 
 fleet_main() {
   echo
-  box "🐧 Mark44928's Fleet · 20 dependency-free tools"
+  box "🐧 Mark44928's Fleet · 19 dependency-free tools"
   echo
   log_info "Termux + Linux · MIT · zero bloat"
   echo
