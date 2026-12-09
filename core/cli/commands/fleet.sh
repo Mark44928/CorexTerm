@@ -8,7 +8,7 @@ import "@/utils/colors"
 
 fleet_main() {
   echo
-  box "🐧 Mark44928's Fleet · 19 dependency-free tools"
+  box "🐧 Mark44928's Fleet · 20 dependency-free tools"
   echo
   log_info "Termux + Linux · MIT · zero bloat"
   echo
@@ -30,6 +30,9 @@ fleet_main() {
   printf "    ${D_CYAN}%-18s${D_NC} %s\n" "NoNameOS" "single-file OS simulation (C++)"
   printf "    ${D_CYAN}%-18s${D_NC} %s\n" "Weatui" "Open-Meteo weather TUI"
   printf "    ${D_CYAN}%-18s${D_NC} %s\n" "Passagen" "password generator (CLI + TUI)"
+  echo
+  separator_section "Media"
+  printf "    ${D_CYAN}%-18s${D_NC} %s\n" "M3UonWeb" "M3U/M3U8 + DASH player PWA"
   echo
   separator_section "Themes & Config"
   printf "    ${D_GREEN}%-18s${D_NC} %s\n" "Greenit" "green theme family"
