@@ -58,6 +58,12 @@
 
 ---
 
+<!-- screenshots -->
+
+## Screenshots
+
+![CorexTerm site (live)](docs/screenshot-web.png)
+
 ## Quick Installation
 
 ```bash
