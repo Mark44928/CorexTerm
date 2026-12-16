@@ -24,6 +24,7 @@ update_main() {
     list_item "shell      - Update ZSH plugins"
     list_item "ui         - Update Termux UI"
     list_item "auto       - Update Automation Tools"
+    list_item "mark       - Update cloned Mark44928 fleet repos (git pull)"
     echo
     log_info "Update specific tools with flags:"
     echo
@@ -106,6 +107,10 @@ _update_full_module() {
   auto)
     import "@/modules/auto"
     update_auto
+    ;;
+  mark)
+    import "@/modules/mark"
+    update_mark
     ;;
   *)
     log_warn "Unknown update target: $target"
@@ -374,10 +379,6 @@ _update_specific_tools() {
         ;;
       ncurses)
         update_ncurses
-        case $? in 0) ((updated_count++));; 1) ((failed_count++));; esac
-        ;;
-      tmate)
-        update_tmate
         case $? in 0) ((updated_count++));; 1) ((failed_count++));; esac
         ;;
       tmux)

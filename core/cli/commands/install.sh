@@ -23,6 +23,7 @@ install_main() {
     list_item "shell      - ZSH + Oh My Zsh + plugins"
     list_item "ui         - Termux UI (font, cursor, extra-keys, banner)"
     list_item "auto       - Automation Tools (n8n)"
+    list_item "mark       - Mark44928's fleet (clone the family)"
 
     echo
     log_info "Install specific tools with flags:"

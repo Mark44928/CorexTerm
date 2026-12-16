@@ -21,7 +21,9 @@ _muse_code_latest_deb_url() {
 		| grep -oE 'https://[^"]*termux[^"]*\.deb' | head -1
 }
 
-_install_muse_code() {
+# Public entry point (callers: tools/ai/all.sh and `corex install ai --muse-code`
+# dispatch on the conventional install_<tool> name).
+install_muse_code() {
 	loading "Installing Muse Code (proot patch)" _install_muse_code_impl
 }
 

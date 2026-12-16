@@ -33,7 +33,7 @@ CORE_TIPS=(
 	"Check your version: ${D_CYAN}corex --version${NC}"
 	"Enable debug logs: ${D_CYAN}export CORE_DEBUG=1${NC}"
 	"Shell remembers your last directory — open Termux where you left off"
-	"Open framework docs: ${D_CYAN}corex open core${NC}"
+	"Open framework docs: ${D_CYAN}corex open site${NC}"
 	"Visit the docs site: ${D_CYAN}corex open corex${NC}"
 
 	# ── Install / Update / Uninstall ─────────────────────────
@@ -137,7 +137,6 @@ CORE_TIPS=(
 	"Modern ls with icons: ${D_CYAN}corex install dev --lsd${NC}"
 	"Syntax-highlighted cat: ${D_CYAN}corex install dev --bat${NC}"
 	"GitHub CLI for PRs and issues: ${D_CYAN}corex install dev --gh${NC}"
-	"Share your terminal instantly: ${D_CYAN}corex install dev --tmate${NC}"
 	"Run Docker without root: ${D_CYAN}corex install dev --udocker${NC}"
 	"Browse files in the terminal: ${D_CYAN}corex install dev --superfile${NC}"
 	"Translate text from terminal: ${D_CYAN}corex install dev --translate${NC}"

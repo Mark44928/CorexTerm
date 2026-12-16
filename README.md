@@ -3,8 +3,8 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 > **CorexTerm fork additions (Mark44928):**
-> - `corex fleet` — catalogue of the 19-repo Mark44928 family (games, calculators, tools, themes)
-> - `corex install mark` — clone the whole fleet into `~/Mark44928`
+> - `corex fleet` — catalogue of the 27-repo Mark44928 family (games, chat, calculators, terminal tools, themes, Android, web)
+> - `corex install mark` — clone the 25 sibling tools into `~/Mark44928`; `corex update mark` pulls them
 >
 > Upstream: [DevCoreXOfficial/core-termux](https://github.com/DevCoreXOfficial/core-termux)
 
@@ -76,20 +76,21 @@ corex
 
 | Command | Description |
 |---------|-------------|
-| [`corex --version`](#core---version) | Show current version |
-| [`corex agent`](#core-agent) | Local AI assistant & task agent |
-| [`corex brain`](#core-brain) | Second brain — save and search memories |
-| [`corex env`](#core-env) | Manage environment variables |
-| [`corex install`](#core-install) | Install specific modules |
-| [`corex show`](#core-show) | Show tool documentation |
-| [`corex update`](#core-update) | Update modules or framework |
-| [`corex uninstall`](#core-uninstall) | Remove installed modules |
-| [`corex reinstall`](#core-reinstall) | Uninstall + reinstall modules |
-| [`corex voice`](#core-voice) | Speech-to-agent via microphone |
-| [`corex open`](#core-open) | Open documentation in browser |
-| [`corex list`](#core-list) | List available tools in modules |
-| [`corex pg`](#core-pg) | PostgreSQL database manager |
-| [`corex init`](#core-init) | Configure existing projects |
+| [`corex --version`](#corex---version) | Show current version |
+| [`corex agent`](#corex-agent) | Local AI assistant & task agent |
+| [`corex brain`](#corex-brain) | Second brain — save and search memories |
+| [`corex env`](#corex-env) | Manage environment variables |
+| [`corex install`](#corex-install) | Install specific modules |
+| [`corex show`](#corex-show) | Show tool documentation |
+| [`corex update`](#corex-update) | Update modules or framework |
+| [`corex uninstall`](#corex-uninstall) | Remove installed modules |
+| [`corex reinstall`](#corex-reinstall) | Uninstall + reinstall modules |
+| [`corex voice`](#corex-voice) | Speech-to-agent via microphone |
+| [`corex open`](#corex-open) | Open documentation in browser |
+| [`corex list`](#corex-list) | List available tools in modules |
+| [`corex pg`](#corex-pg) | PostgreSQL database manager |
+| [`corex init`](#corex-init) | Configure existing projects |
+| [`corex fleet`](#corex-fleet) | Catalogue the Mark44928 fleet (27 repos) |
 
 ---
 
@@ -482,6 +483,8 @@ corex install npm --typescript --prettier      # Install only TypeScript and Pre
 
 > **Tip:** Run `corex list <module>` to see all available tools and their flags.
 
+> **Fleet:** `corex install mark` clones the Mark44928 family (25 sibling tools) into `~/Mark44928`. See [`corex fleet`](#corex-fleet) for the catalogue.
+
 ---
 
 ### `corex update`
@@ -500,6 +503,7 @@ In addition to all [Common Modules](#common-modules), `corex update` also suppor
 | Target | Description |
 |--------|-------------|
 | `corex` | CorexTerm framework only |
+| `mark` | Cloned Mark44928 fleet repos (git pull) |
 
 **Update entire module:**
 
@@ -678,6 +682,56 @@ $ cd my-next-app && corex init next
 
 ---
 
+### `corex fleet`
+
+Catalogue the Mark44928 fleet — the 27-repo family of dependency-free tools for Termux + Linux. Read-only: no installs, no side effects.
+
+```bash
+corex fleet            # Show the catalogue (default)
+corex fleet --json     # Machine-readable JSON catalogue
+corex fleet --help     # Show help
+```
+
+The 26 repos below plus the [Mark44928 hub](https://mark44928.github.io/Mark44928/) (profile) repo make up the 27-repo family. Repos marked **live** / **play** have a published web demo on GitHub Pages. Every repo lives at `github.com/Mark44928/<name>`.
+
+| Group | Repo | Demo | Description |
+|-------|------|------|-------------|
+| Games | [SnakTUI](https://github.com/Mark44928/SnakTUI) | [live](https://mark44928.github.io/SnakTUI/) | terminal Snake: power-ups, 14 themes, scores |
+| Games | [Solvamath](https://github.com/Mark44928/Solvamath) | [live](https://mark44928.github.io/Solvamath/) | math puzzles: 8 families, 4 modes, streaks |
+| Games | [PlusaChess](https://github.com/Mark44928/PlusaChess) | — | terminal chess in C++17 + FTXUI |
+| Games | [GrubBlastersHTML](https://github.com/Mark44928/GrubBlastersHTML) | [play](https://mark44928.github.io/GrubBlastersHTML/) | turn-based artillery, zero dependencies |
+| Games | [LinuBirth](https://github.com/Mark44928/LinuBirth) | [live](https://mark44928.github.io/LinuBirth/) | Linus Torvalds birthday countdown, web + CLI |
+| Games | [TuxMorph](https://github.com/Mark44928/TuxMorph) | [live](https://mark44928.github.io/TuxMorph/) | living ASCII Tux reacts to load, RAM, time |
+| AI & chat | [OhMyTux](https://github.com/Mark44928/OhMyTux) | [live](https://mark44928.github.io/OhMyTux/) | run a command, get roasted for it |
+| AI & chat | [OneShotAITux](https://github.com/Mark44928/OneShotAITux) | [live](https://mark44928.github.io/OneShotAITux/) | one-shot keyless chat: Tux answers only |
+| AI & chat | [KeylessChat](https://github.com/Mark44928/KeylessChat) | [live](https://mark44928.github.io/KeylessChat/) | AI chat with no login; free models or key |
+| Calculators | [Plusalator](https://github.com/Mark44928/Plusalator) | — | Qalculate-style REPL, C++17, single binary |
+| Calculators | [Pythonator](https://github.com/Mark44928/Pythonator) | — | pure-stdlib Python calculator; no eval() |
+| Calculators | [CalculaHTML](https://github.com/Mark44928/CalculaHTML) | [live](https://mark44928.github.io/CalculaHTML/) | calculator PWA in a single HTML file |
+| Terminal tools | [Plusafetch](https://github.com/Mark44928/Plusafetch) | — | modular C++23 system fetch for Termux |
+| Terminal tools | [Weatui](https://github.com/Mark44928/Weatui) | — | weather TUI on Open-Meteo: cities, 7-day |
+| Terminal tools | [Passagen](https://github.com/Mark44928/Passagen) | [live](https://mark44928.github.io/Passagen/) | password generator: passwords + xkcd phrases |
+| Terminal tools | [NoNameOS](https://github.com/Mark44928/NoNameOS) | — | a mini OS in your terminal: shell, games |
+| Terminal tools | [core-termux](https://github.com/Mark44928/CorexTerm) | — | this repo — modular dev environment (corex) |
+| Themes | [Greenit](https://github.com/Mark44928/Greenit) | — | green color scheme: Vim, Neovim, Emacs, Zsh |
+| Themes | [Bluney](https://github.com/Mark44928/Bluney) | — | blue color scheme for the same crowd |
+| Themes | [Yellen](https://github.com/Mark44928/Yellen) | — | yellow color scheme for the same crowd |
+| Themes | [FlufflessPrompt](https://github.com/Mark44928/FlufflessPrompt) | — | quiet Oh My Zsh theme: git state, clock |
+| Android | [Easy-Termux-Package-Manager](https://github.com/Mark44928/Easy-Termux-Package-Manager) | — | single-file bash package manager |
+| Android | [android12-fastfetch](https://github.com/Mark44928/android12-fastfetch) | — | fastfetch config tuned for Android 12 + X11 |
+| Android | [Android9-audios](https://github.com/Mark44928/Android9-audios) | — | 217 Android 9 ringtones, alarms, UI sounds |
+| Android | [debloat-android-tv](https://github.com/Mark44928/debloat-android-tv) | — | anti-bloatware list for Android TV boxes |
+| Web & media | [M3UonWeb](https://github.com/Mark44928/M3UonWeb) | [live](https://mark44928.github.io/M3UonWeb/) | play M3U/M3U8 in the browser; offline PWA |
+
+**Clone the family:**
+
+```bash
+corex install mark     # Clone the 25 sibling tools into ~/Mark44928
+corex update mark      # git pull every cloned fleet repo
+```
+
+---
+
 ## Template Details
 
 ### Next.js (`corex init next`)
@@ -843,7 +897,6 @@ corex install dev
 | **Bat** | `bat` | Modern `cat` replacement with syntax highlighting |
 | **Proot** | `proot` | Chroot alternative for user-space |
 | **Ncurses Utils** | `ncurses-utils` | Terminal UI manipulation tools |
-| **Tmate** | `tmate` | Instant terminal sharing |
 | **Tmux** | `tmux` | Terminal multiplexer |
 | **OpenSSH** | `openssh` | SSH server and client |
 | **Cloudflared** | `cloudflared` | Cloudflare Tunnel client |
@@ -1257,7 +1310,7 @@ corex pg stop              # Stop
 ```bash
 corex update corex          # Framework only
 corex update shell         # ZSH plugins only
-corex update ai --qwen     # Specific AI tool only
+corex update ai --qwen-code # Specific AI tool only
 ```
 
 ### Uninstall

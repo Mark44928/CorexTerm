@@ -364,10 +364,6 @@ _reinstall_specific_tools() {
         reinstall_ncurses
         case $? in 0) ((reinstalled_count++));; 1) ((failed_count++));; esac
         ;;
-      tmate)
-        reinstall_tmate
-        case $? in 0) ((reinstalled_count++));; 1) ((failed_count++));; esac
-        ;;
       tmux)
         reinstall_tmux
         case $? in 0) ((reinstalled_count++));; 1) ((failed_count++));; esac

@@ -374,10 +374,6 @@ _uninstall_specific_tools() {
         uninstall_ncurses
         case $? in 0) ((uninstalled_count++));; 1) ((failed_count++));; esac
         ;;
-      tmate)
-        uninstall_tmate
-        case $? in 0) ((uninstalled_count++));; 1) ((failed_count++));; esac
-        ;;
       tmux)
         uninstall_tmux
         case $? in 0) ((uninstalled_count++));; 1) ((failed_count++));; esac

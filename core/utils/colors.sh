@@ -9,6 +9,7 @@ CYAN=$'\e[1;36m'
 RED=$'\e[1;31m'
 PURPLE=$'\e[1;35m'
 YELLOW=$'\e[1;33m'
+WHITE=$'\e[1;37m' # bright white (same as NC, named for intent)
 NC=$'\e[1;37m' # no color or white
 
 # dark colors
@@ -19,6 +20,7 @@ D_CYAN=$'\e[0;36m'
 D_RED=$'\e[0;31m'
 D_PURPLE=$'\e[0;35m'
 D_YELLOW=$'\e[0;33m'
+D_DIM=$'\e[0;90m' # dim gray for de-emphasized text
 D_NC=$'\e[0;37m' # no color or white
 
 # CorexTerm signature teal (truecolor)

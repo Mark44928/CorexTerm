@@ -35,13 +35,13 @@ Current modules: `lang`, `db`, `ai`, `editor`, `dev`, `npm`, `shell`, `ui`, `aut
 
 ## Fork additions (Mark44928)
 
-- `corex fleet` — catalogue of the 19-repo Mark44928 family (`core/cli/commands/fleet.sh`).
-- `corex install mark` — clone the fleet into `~/Mark44928` (`core/modules/mark.sh`).
+- `corex fleet` — catalogue of the 27-repo Mark44928 family (`core/cli/commands/fleet.sh`); supports `--json`.
+- `corex install mark` — clone the 25 sibling tools into `~/Mark44928`; `corex update mark` pulls them (`core/modules/mark.sh`).
 
 ## Invariants
 
 - **Termux first, Linux too.** No FHS paths, no root tooling. Shebangs: `#!/data/data/com.termux/files/usr/bin/env bash`. Inject `TMPDIR=/data/data/com.termux/files/usr/tmp`.
-- **Generated/installed files** live under `$PREFIX`, `$HOME/.config/corex` (config), `$HOME/.cache/corex` (cache). The data dir is `core-termux` (internal, do not rename — paths depend on it).
+- **Generated/installed files** live under `$PREFIX` (the `corex` symlink). Config is `$HOME/.config/core-termux`, cache is `$HOME/.cache/core-termux`, the repo is cloned to `$HOME/.local/share/core-termux`, and tool data lives in `$HOME/.local/share/core-termux-data` (internal names, do not rename — paths depend on them).
 - **The command is `corex`**, not `core` (avoids conflict with upstream). Display name is **CorexTerm / CODEXTERM**; lowercase `core-termux` remains only in paths/URLs.
 - **Proot-wrapped tools** (e.g., Muse Code) must stay proot-wrapped (the musl binary hits SIGSYS on Android without it).
 
