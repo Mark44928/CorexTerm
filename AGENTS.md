@@ -40,7 +40,7 @@ Current modules: `lang`, `db`, `ai`, `editor`, `dev`, `npm`, `shell`, `ui`, `aut
 
 ## Invariants
 
-- **Termux first, Linux too.** No FHS paths, no root tooling. Shebangs: `#!/data/data/com.termux/files/usr/bin/env bash`. Inject `TMPDIR=/data/data/com.termux/files/usr/tmp`.
+- **Termux first, Linux too.** No FHS paths, no root tooling. Shebangs: `#!/data/data/com.termux/files/usr/bin/env bash`.
 - **Generated/installed files** live under `$PREFIX` (the `corex` symlink). Config is `$HOME/.config/core-termux`, cache is `$HOME/.cache/core-termux`, the repo is cloned to `$HOME/.local/share/core-termux`, and tool data lives in `$HOME/.local/share/core-termux-data` (internal names, do not rename — paths depend on them).
 - **The command is `corex`**, not `core` (avoids conflict with upstream). Display name is **CorexTerm / CODEXTERM**; lowercase `core-termux` remains only in paths/URLs.
 - **Proot-wrapped tools** (e.g., Muse Code) must stay proot-wrapped (the musl binary hits SIGSYS on Android without it).
