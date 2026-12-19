@@ -684,7 +684,7 @@ $ cd my-next-app && corex init next
 
 ### `corex fleet`
 
-Catalogue the Mark44928 fleet — the 27-repo family of dependency-free tools for Termux + Linux. Read-only: no installs, no side effects.
+Catalogue the Mark44928 fleet — the 27-repo family of mostly small tools for Termux + Linux; a few TUIs lean on FTXUI or Textual. Read-only: no installs, no side effects.
 
 ```bash
 corex fleet            # Show the catalogue (default)

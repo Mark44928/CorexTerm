@@ -3,8 +3,9 @@
 import "@/utils/log"
 import "@/utils/colors"
 
-# Mark44928's fleet — the 27-repo family of dependency-free tools for
-# Termux + Linux. A read-only catalogue; no installs, no side effects.
+# Mark44928's fleet — the 27-repo family of mostly small tools for
+# Termux + Linux; a few TUIs lean on FTXUI or Textual. A read-only
+# catalogue; no installs, no side effects.
 #
 # Data: one record per repo, "group|name|description|demo", where demo is
 # empty, "live" or "play". Every repo lives at github.com/Mark44928/<name>;
@@ -98,7 +99,7 @@ _fleet_help() {
 	box "corex fleet"
 	echo
 	log_info "Catalogue the Mark44928 fleet — the 27-repo family of"
-	log_info "dependency-free tools for Termux + Linux."
+	log_info "mostly small tools for Termux + Linux; a few TUIs lean on FTXUI or Textual."
 	echo
 	separator_section "Usage"
 	echo

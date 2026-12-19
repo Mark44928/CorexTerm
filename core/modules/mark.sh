@@ -5,7 +5,8 @@ import "@/utils/colors"
 
 LOG_FILE="$CORE_CACHE/install_mark.log"
 
-# Mark44928's fleet — clone the dependency-free tools for Termux + Linux.
+# Mark44928's fleet — clone the mostly small tools for Termux + Linux;
+# a few TUIs lean on FTXUI or Textual.
 # Clones each repo to $HOME/Mark44928 (or MARK_DIR). No builds, no installs —
 # you run each tool from its clone. Python tools need only python3; C++ tools
 # build with `make` inside their dir.
